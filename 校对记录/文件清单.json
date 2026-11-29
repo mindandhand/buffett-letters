@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18508,
-      "sha256": "bc22abec807330de68b19865e1e0d0bbafc675a46d6cc4f0839f46a9612e8da6"
+      "bytes": 18871,
+      "sha256": "55df468a238d63347a6ffddd5f1d8940fb53b393a0edc7b4418077e66d94f626"
     },
     {
       "path": "中文版/1977.docx",
@@ -1512,9 +1512,14 @@
       "sha256": "baa7a2afb06d93e7e73762194c02e144b88703e9594031b0c26f1d2ebd277e9c"
     },
     {
+      "path": "校对记录/1984-Superinvestors-资料说明.md",
+      "bytes": 1120,
+      "sha256": "b41ee489db5b6de0407170d8dc8c5604565ffbb4b815c7f7eb7f976a929ac3d5"
+    },
+    {
       "path": "校对记录/1984.md",
-      "bytes": 236,
-      "sha256": "49136695fa8a848955ac40ecb85027b72b66c420a81f1e524300d85a89d51aaa"
+      "bytes": 439,
+      "sha256": "66054eede574cfaa47f0d2135f013f7194a467d0b00454e320fd22710dac97fb"
     },
     {
       "path": "校对记录/1985.md",
