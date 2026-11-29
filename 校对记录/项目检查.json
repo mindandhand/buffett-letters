@@ -1,11 +1,11 @@
 {
   "years": 48,
-  "markdown_files": 165,
-  "word_files": 165,
-  "original_files": 55,
+  "markdown_files": 168,
+  "word_files": 168,
+  "original_files": 56,
   "annual_original_files": 48,
-  "supplemental_original_files": 7,
-  "completed_supplemental_translations": 7,
+  "supplemental_original_files": 8,
+  "completed_supplemental_translations": 8,
   "source_hashes": "passed",
   "local_markdown_links": "passed",
   "word_text_preservation": "passed",
@@ -1554,6 +1554,42 @@
           "word": "中英对照版/2026-11-16-Buffett-Thanksgiving.docx",
           "markdown_sha256": "986c7954e04d42f07fe327059214542c1bf4fea09132219ee4a967120941cb1b",
           "word_sha256": "3b790162320d446641b868caa80178380dd3db4ec6e1265cc6354591584d6f85",
+          "numeric_sequence": "passed",
+          "chinese_character_sequence": "passed",
+          "english_word_sequence": "passed"
+        }
+      ]
+    },
+    {
+      "id": "1984-superinvestors",
+      "source_file": "原始资料/1984-05-17-Superinvestors-of-Graham-and-Doddsville.pdf",
+      "sha256": "cc52c4bd98542214bd3987edcd17000724d0138d25a101c819c3b8ce0c853c3f",
+      "source_status": "passed",
+      "translation_status": "complete",
+      "editions": [
+        {
+          "markdown": "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+          "word": "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+          "markdown_sha256": "0589476d0b330e6136d26b1641a3ffbadc73f5b704bac3330689a6d8749df498",
+          "word_sha256": "dbd9da4cdef64f8f939e2521a6a1c31bdb614eaa323a85cd3d22d34d821c7e24",
+          "numeric_sequence": "passed",
+          "chinese_character_sequence": "passed",
+          "english_word_sequence": "passed"
+        },
+        {
+          "markdown": "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+          "word": "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+          "markdown_sha256": "142929762686ae9d73c591d779ec6188a9f7edc3d0bb00d1b0db3b00d8840831",
+          "word_sha256": "2afb743767992747af654cfff99c3343cf19a24dfbafc879a927fc118f8cf08c",
+          "numeric_sequence": "passed",
+          "chinese_character_sequence": "passed",
+          "english_word_sequence": "passed"
+        },
+        {
+          "markdown": "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+          "word": "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+          "markdown_sha256": "38c3331cc9b46a98e4aeb2ac6e3b591fa6bb6d7cfe0f37f180452824fd033d3f",
+          "word_sha256": "c99931dd2bc01b439b975c6e97f236ecbf03b1310b534d903c89ecfc78e9b6e3",
           "numeric_sequence": "passed",
           "chinese_character_sequence": "passed",
           "english_word_sequence": "passed"

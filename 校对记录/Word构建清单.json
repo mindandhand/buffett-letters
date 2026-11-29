@@ -84,6 +84,18 @@
     "independent_human_final_layout_review": false
   },
   {
+    "file": "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+    "markdown_sha256": "0589476d0b330e6136d26b1641a3ffbadc73f5b704bac3330689a6d8749df498",
+    "word_sha256": "dbd9da4cdef64f8f939e2521a6a1c31bdb614eaa323a85cd3d22d34d821c7e24",
+    "tables": 26,
+    "images": 0,
+    "fixed_width_blocks": 0,
+    "render_status": "rendered_all_pages",
+    "rendered_pages": 18,
+    "visual_review": "all_pages_individually_inspected_at_full_image_size",
+    "independent_human_final_layout_review": false
+  },
+  {
     "file": "中文版/1984.docx",
     "markdown_sha256": "c72c91c5c7c421ed69c1e8419ea9642e6d93afddc53970b9dac56bdde411894d",
     "word_sha256": "04b142120e2fbaa0d21c4831428e5ce47e29ce3ad562e0e40cf6e5be284fd985",
@@ -744,6 +756,18 @@
     "independent_human_final_layout_review": false
   },
   {
+    "file": "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+    "markdown_sha256": "38c3331cc9b46a98e4aeb2ac6e3b591fa6bb6d7cfe0f37f180452824fd033d3f",
+    "word_sha256": "c99931dd2bc01b439b975c6e97f236ecbf03b1310b534d903c89ecfc78e9b6e3",
+    "tables": 52,
+    "images": 0,
+    "fixed_width_blocks": 0,
+    "render_status": "rendered_all_pages",
+    "rendered_pages": 41,
+    "visual_review": "all_pages_individually_inspected_at_full_image_size",
+    "independent_human_final_layout_review": false
+  },
+  {
     "file": "中英对照版/1984.docx",
     "markdown_sha256": "5f1c553161c1609411afbb104a29e75eacfb664a4a58f2187e1d5e967f10e3ae",
     "word_sha256": "90e1052d5e2608a6a72b4d7531c6da74a009170d714d309551e294758d98fe24",
@@ -1401,6 +1425,18 @@
     "render_status": "rendered_all_pages",
     "rendered_pages": 18,
     "visual_review": "representative_pages_and_flagged_pages_only",
+    "independent_human_final_layout_review": false
+  },
+  {
+    "file": "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+    "markdown_sha256": "142929762686ae9d73c591d779ec6188a9f7edc3d0bb00d1b0db3b00d8840831",
+    "word_sha256": "2afb743767992747af654cfff99c3343cf19a24dfbafc879a927fc118f8cf08c",
+    "tables": 26,
+    "images": 0,
+    "fixed_width_blocks": 0,
+    "render_status": "rendered_all_pages",
+    "rendered_pages": 16,
+    "visual_review": "all_pages_individually_inspected_at_full_image_size",
     "independent_human_final_layout_review": false
   },
   {

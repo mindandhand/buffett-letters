@@ -1,12 +1,12 @@
 {
-  "documents": 165,
-  "pages": 4584,
+  "documents": 168,
+  "pages": 4659,
   "all_documents_rendered": true,
   "all_pages_automatically_checked": true,
   "blank_pages": 0,
   "characters_outside_page": 0,
   "cjk_glyph_pixel_flags": 0,
-  "visual_review": "Original 144 editions: representative title, body, wide table, bilingual transition and photograph pages inspected. Supplemental 21 editions: all 127 final pages viewed in overview sheets, selected details viewed at full size. Not independent human final layout review.",
+  "visual_review": "Original 144 editions: representative title, body, wide table, bilingual transition and photograph pages inspected. Supplemental 21 editions: all 127 final pages viewed in overview sheets, selected details viewed at full size. New 1984 essay, 3 editions: all 75 pages individually viewed at full image size. Not independent human final layout review.",
   "independent_human_final_layout_review": false,
   "rendered_images_in_repository": false,
   "documents_checked": [
@@ -37996,6 +37996,630 @@
           "page": 3,
           "characters": 232,
           "cjk_characters": 34,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        }
+      ]
+    },
+    {
+      "file": "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+      "word_sha256": "dbd9da4cdef64f8f939e2521a6a1c31bdb614eaa323a85cd3d22d34d821c7e24",
+      "pages": 18,
+      "flags": [],
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 1177,
+          "cjk_characters": 971,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 2,
+          "characters": 1283,
+          "cjk_characters": 1091,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 3,
+          "characters": 1079,
+          "cjk_characters": 878,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 4,
+          "characters": 450,
+          "cjk_characters": 21,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 5,
+          "characters": 801,
+          "cjk_characters": 470,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 6,
+          "characters": 667,
+          "cjk_characters": 244,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 7,
+          "characters": 518,
+          "cjk_characters": 62,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 8,
+          "characters": 565,
+          "cjk_characters": 316,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 9,
+          "characters": 853,
+          "cjk_characters": 692,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 10,
+          "characters": 783,
+          "cjk_characters": 48,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 11,
+          "characters": 834,
+          "cjk_characters": 161,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 12,
+          "characters": 554,
+          "cjk_characters": 291,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 13,
+          "characters": 494,
+          "cjk_characters": 124,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 14,
+          "characters": 719,
+          "cjk_characters": 414,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 15,
+          "characters": 857,
+          "cjk_characters": 307,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 16,
+          "characters": 633,
+          "cjk_characters": 293,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 17,
+          "characters": 620,
+          "cjk_characters": 306,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 18,
+          "characters": 1195,
+          "cjk_characters": 976,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        }
+      ]
+    },
+    {
+      "file": "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+      "word_sha256": "c99931dd2bc01b439b975c6e97f236ecbf03b1310b534d903c89ecfc78e9b6e3",
+      "pages": 41,
+      "flags": [],
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 2698,
+          "cjk_characters": 21,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 2,
+          "characters": 1460,
+          "cjk_characters": 660,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 3,
+          "characters": 2693,
+          "cjk_characters": 151,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 4,
+          "characters": 1752,
+          "cjk_characters": 588,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 5,
+          "characters": 2684,
+          "cjk_characters": 215,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 6,
+          "characters": 1953,
+          "cjk_characters": 559,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 7,
+          "characters": 2081,
+          "cjk_characters": 334,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 8,
+          "characters": 753,
+          "cjk_characters": 423,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 9,
+          "characters": 666,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 10,
+          "characters": 452,
+          "cjk_characters": 23,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 11,
+          "characters": 1190,
+          "cjk_characters": 103,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 12,
+          "characters": 1154,
+          "cjk_characters": 191,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 13,
+          "characters": 675,
+          "cjk_characters": 186,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 14,
+          "characters": 1032,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 15,
+          "characters": 599,
+          "cjk_characters": 227,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 16,
+          "characters": 962,
+          "cjk_characters": 28,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 17,
+          "characters": 910,
+          "cjk_characters": 40,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 18,
+          "characters": 571,
+          "cjk_characters": 310,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 19,
+          "characters": 1765,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 20,
+          "characters": 578,
+          "cjk_characters": 231,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 21,
+          "characters": 1576,
+          "cjk_characters": 218,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 22,
+          "characters": 954,
+          "cjk_characters": 261,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 23,
+          "characters": 767,
+          "cjk_characters": 38,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 24,
+          "characters": 1239,
+          "cjk_characters": 4,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 25,
+          "characters": 728,
+          "cjk_characters": 26,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 26,
+          "characters": 567,
+          "cjk_characters": 141,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 27,
+          "characters": 1621,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 28,
+          "characters": 612,
+          "cjk_characters": 385,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 29,
+          "characters": 530,
+          "cjk_characters": 15,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 30,
+          "characters": 1451,
+          "cjk_characters": 13,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 31,
+          "characters": 735,
+          "cjk_characters": 367,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 32,
+          "characters": 1102,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 33,
+          "characters": 758,
+          "cjk_characters": 119,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 34,
+          "characters": 2016,
+          "cjk_characters": 74,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 35,
+          "characters": 773,
+          "cjk_characters": 413,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 36,
+          "characters": 478,
+          "cjk_characters": 44,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 37,
+          "characters": 1496,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 38,
+          "characters": 718,
+          "cjk_characters": 43,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 39,
+          "characters": 1695,
+          "cjk_characters": 376,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 40,
+          "characters": 2280,
+          "cjk_characters": 327,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 41,
+          "characters": 1229,
+          "cjk_characters": 574,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        }
+      ]
+    },
+    {
+      "file": "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+      "word_sha256": "2afb743767992747af654cfff99c3343cf19a24dfbafc879a927fc118f8cf08c",
+      "pages": 16,
+      "flags": [],
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 4325,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 2,
+          "characters": 4587,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 3,
+          "characters": 3626,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 4,
+          "characters": 798,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 5,
+          "characters": 2081,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 6,
+          "characters": 1259,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 7,
+          "characters": 1465,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 8,
+          "characters": 3019,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 9,
+          "characters": 1357,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 10,
+          "characters": 1238,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 11,
+          "characters": 1631,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 12,
+          "characters": 2053,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 13,
+          "characters": 2529,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 14,
+          "characters": 621,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 15,
+          "characters": 3059,
+          "cjk_characters": 0,
+          "images": 0,
+          "width": 595.3,
+          "height": 841.9
+        },
+        {
+          "page": 16,
+          "characters": 2275,
+          "cjk_characters": 0,
           "images": 0,
           "width": 595.3,
           "height": 841.9

@@ -16,7 +16,7 @@ def main():
     if lang=='中英对照版':parts.extend([f'## 原件第{page["source_page"]}页','### English',page['english'],'### 中文',page['chinese']])
     else:
      text=page['chinese' if lang=='中文版' else 'english']
-     if r['id']=='2026-11-16-buffett-thanksgiving' and page['source_page']==2:parts[-1]+=('' if lang=='中文版' else ' ')+text
+     if page.get('join_previous_page') or (r['id']=='2026-11-16-buffett-thanksgiving' and page['source_page']==2):parts[-1]+=('' if lang=='中文版' else ' ')+text
      else:parts.append(text)
    (ROOT/lang/(d['stem']+'.md')).write_text('\n\n'.join(parts)+'\n')
  print(f'{len(source)} complete supplemental documents generated in three editions.')

@@ -51,7 +51,8 @@ def main():
     assert all(re.fullmatch(r'\s*:?-{3,}:?\s*',c) for c in lines[1].split('|')[1:-1]),(str(path),'table separator')
     if lang=='中文版':table_count+=1
  render=json.loads((ROOT/'校对记录/Word排版检查.json').read_text());build=json.loads((ROOT/'校对记录/Word构建清单.json').read_text());bmap={r['file']:r for r in build}
- assert len(render['documents_checked'])==165 and len(bmap)==165
+ expected_word_count=3*(len(annual)+len(meta['documents']))
+ assert len(render['documents_checked'])==expected_word_count and len(bmap)==expected_word_count
  for r in render['documents_checked']:
   p=ROOT/r['file'];b=bmap[r['file']]
   assert sha(p)==r['word_sha256']==b['word_sha256'] and sha(p.with_suffix('.md'))==b['markdown_sha256'],r['file']
@@ -62,6 +63,6 @@ def main():
    assert '<w:ins ' not in xml and '<w:del ' not in xml,r['file']
  report=dict(documents=len(rows),annual_documents=len(annual),supplemental_documents=len(meta['documents']),annual_alignment_groups=sum(map(len,annual.values())),supplemental_source_pages=sum(r['pages'] for r in meta['documents']),chinese_markdown_tables=table_count,alignment_check='passed (whitespace and heading markup ignored; body text retained)',markdown_table_structure='passed',word_render_hash_binding='passed',word_markdown_hash_binding='passed',word_files=len(bmap),rendered_word_pages=sum(r['pages'] for r in render['documents_checked']),tracked_changes_macros_embedded_objects='none found',semantic_review_scope='Automated structural checks do not prove sentence meaning. See 总体审查报告.md for semantic sampling and inherited reviews.',records=rows)
  (ROOT/'校对记录/总体检查.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
- print(f"{len(rows)} documents: three-edition alignment passed; {table_count} Chinese tables structurally valid; 165 Word artifacts bound to reviewed Markdown and render hashes.")
+ print(f"{len(rows)} documents: three-edition alignment passed; {table_count} Chinese tables structurally valid; {len(bmap)} Word artifacts bound to reviewed Markdown and render hashes.")
 
 if __name__=='__main__':main()

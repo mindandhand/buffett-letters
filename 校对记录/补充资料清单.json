@@ -1,7 +1,7 @@
 {
   "checked_as_of": "2026-11-27",
   "downloaded_at_utc": "2026-11-27T01:33:14.163697+00:00",
-  "scope": "Official shareholder messages, philanthropic comments and succession context published in2025–2026, plus the2025fiscal-year annual letter published in2026.",
+  "scope": "Seven official 2025–2026 supplemental documents and the user-provided 1984 Superinvestors essay.",
   "annual_year_convention": "Annual letter filenames1977–2024followfinancialreportingyear, notpublicationyear.",
   "annual_2026_status": "Not listed in the official Greg Abel annual-letter directory as of2026-11-27; no2026fiscal-year annual letter is claimed.",
   "official_indexes": [
@@ -206,6 +206,34 @@
       "edition_stem": "2026-11-16-Buffett-Thanksgiving",
       "translation_source_pages_complete": 2,
       "review_record": "校对记录/补译审核.json"
+    },
+    {
+      "id": "1984-superinvestors",
+      "publication_date": "1984-05-17",
+      "reporting_year": null,
+      "title_zh": "格雷厄姆—多德村的超级投资者",
+      "title_en": "The Superinvestors of Graham-and-Doddsville",
+      "author": "Warren E. Buffett",
+      "kind": "special_essay",
+      "url": "https://business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville",
+      "pages": 18,
+      "source_file": "原始资料/1984-05-17-Superinvestors-of-Graham-and-Doddsville.pdf",
+      "sha256": "cc52c4bd98542214bd3987edcd17000724d0138d25a101c819c3b8ce0c853c3f",
+      "bytes": 613133,
+      "source_status": "user_provided_pdf_checked",
+      "translation_status": "complete",
+      "edition_stem": "1984-05-17-Superinvestors-of-Graham-and-Doddsville",
+      "translated_editions": [
+        "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+        "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+        "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+        "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+        "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+        "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx"
+      ],
+      "translation_source_pages_complete": 18,
+      "review_record": "校对记录/1984-Superinvestors-审核.json",
+      "source_provenance": "User saved the Columbia Business School page as PDF and identified the downloaded file for translation. Browser print headers and footers removed from reading editions."
     }
   ]
 }

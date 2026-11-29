@@ -24,9 +24,9 @@ python3 工具/build_word.py
 python3 工具/check_project.py
 ```
 
-检查工具核对48年及7份补充资料的文件覆盖、原始资料哈希、本地链接，以及Markdown与Word的数字序列、中文字符序列和英文词序。通过这些检查不能替代语义校对或Word逐页视觉终审。
+检查工具核对48年及8份补充资料的文件覆盖、原始资料哈希、本地链接，以及Markdown与Word的数字序列、中文字符序列和英文词序。通过这些检查不能替代语义校对或Word逐页视觉终审。
 
-2025—2026年补充原件单独登记在`校对记录/补充资料清单.json`，三套全文各7份，与48篇原年度信分开登记。检查工具也会验证这些PDF的文件头、大小和哈希。需要恢复缺失的已登记原件时运行：
+补充原件单独登记在`校对记录/补充资料清单.json`，三套全文各8份（7份2025—2026年资料及1篇1984年专题），与48篇原年度信分开登记。检查工具也会验证这些PDF的文件头、大小和哈希。需要恢复缺失的已登记原件时运行：
 
 ```sh
 python3 工具/fetch_supplements.py
@@ -36,7 +36,7 @@ python3 工具/fetch_supplements.py
 
 修改Word样式后，应重新使用LibreOffice导出PDF与页面图片，检查字体、表格、图片和分页。页面图片属于排版检查资料，不放进阅读目录。
 
-补充资料从已审核的页级对齐数据生成三套Markdown，再生成21份Word：
+补充资料从已审核的页级对齐数据生成三套Markdown，再生成24份Word：
 
 ```sh
 python3 工具/build_supplements.py
@@ -44,6 +44,8 @@ python3 工具/build_word.py --supplements
 python3 工具/check_project.py
 ```
 
-对应数据为`校对记录/补充对齐数据.json`。`build_word.py`不带参数会生成全部165份Word；`--stem 文件名`可仅生成指定补充资料。
+对应数据为`校对记录/补充对齐数据.json`。`build_word.py`不带参数会生成全部168份Word；`--stem 文件名`可仅生成指定补充资料。
 
-`check_project.py`同时调用`audit_collection.py`，核对55份资料的单语正文与对齐数据、中英对照正文、Markdown表格结构，以及Word与Markdown、已有渲染检查记录的哈希绑定。仅改Markdown后，需先更新对应对齐数据、生成对照版及Word，再重新渲染并更新Word检查记录；校验不会把旧渲染记录当作新稿认证。
+`check_project.py`同时调用`audit_collection.py`，核对56份资料的单语正文与对齐数据、中英对照正文、Markdown表格结构，以及Word与Markdown、已有渲染检查记录的哈希绑定。仅改Markdown后，需先更新对应对齐数据、生成对照版及Word，再重新渲染并更新Word检查记录；校验不会把旧渲染记录当作新稿认证。
+
+1984年专题原件是用户提供的浏览器打印PDF，下载工具仅核验其已有哈希，不会用网页地址替换PDF；缺失时需要恢复用户提供的文件。

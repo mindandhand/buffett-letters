@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18871,
-      "sha256": "55df468a238d63347a6ffddd5f1d8940fb53b393a0edc7b4418077e66d94f626"
+      "bytes": 19528,
+      "sha256": "65985a50b725e46b94c349547ddbd8c60881e8a18f62d4308e8b768d3b4a614d"
     },
     {
       "path": "中文版/1977.docx",
@@ -90,6 +90,16 @@
       "path": "中文版/1983.md",
       "bytes": 63353,
       "sha256": "2117adff4979a14b28668f37f1e132b6cd06ecd13fae6324a8cde91499f55a67"
+    },
+    {
+      "path": "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+      "bytes": 60015,
+      "sha256": "dbd9da4cdef64f8f939e2521a6a1c31bdb614eaa323a85cd3d22d34d821c7e24"
+    },
+    {
+      "path": "中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+      "bytes": 36219,
+      "sha256": "0589476d0b330e6136d26b1641a3ffbadc73f5b704bac3330689a6d8749df498"
     },
     {
       "path": "中文版/1984.docx",
@@ -642,6 +652,16 @@
       "sha256": "f9ee0cf16677da103e0dfd646a9e4c23ab2a213ae75349476475f0bc9ca01e9e"
     },
     {
+      "path": "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+      "bytes": 86074,
+      "sha256": "c99931dd2bc01b439b975c6e97f236ecbf03b1310b534d903c89ecfc78e9b6e3"
+    },
+    {
+      "path": "中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+      "bytes": 78016,
+      "sha256": "38c3331cc9b46a98e4aeb2ac6e3b591fa6bb6d7cfe0f37f180452824fd033d3f"
+    },
+    {
       "path": "中英对照版/1984.docx",
       "bytes": 110079,
       "sha256": "90e1052d5e2608a6a72b4d7531c6da74a009170d714d309551e294758d98fe24"
@@ -1157,6 +1177,11 @@
       "sha256": "3d74da78af60d748df810860af64100a52c8031f572e9f9411e42ab5afbd69a9"
     },
     {
+      "path": "原始资料/1984-05-17-Superinvestors-of-Graham-and-Doddsville.pdf",
+      "bytes": 613133,
+      "sha256": "cc52c4bd98542214bd3987edcd17000724d0138d25a101c819c3b8ce0c853c3f"
+    },
+    {
       "path": "原始资料/1984.html",
       "bytes": 85836,
       "sha256": "c1eea368a005ea4c26c5c32c47da48255ecf21bd15ec7d8af174e750d2e73ad8"
@@ -1438,13 +1463,13 @@
     },
     {
       "path": "工具/README.md",
-      "bytes": 2550,
-      "sha256": "8e3b4042abe20be96d5031c06296670fd7afdc0bdc9ab61c4575b26681c14995"
+      "bytes": 2763,
+      "sha256": "951371087d41a92bf34801dbeca542b85d4ba1e186359b9af13da3f9f3a62252"
     },
     {
       "path": "工具/audit_collection.py",
-      "bytes": 4977,
-      "sha256": "ee9ed95c366a05d9a55b2ab4a2e5628199798e907ff445770fc55cf6026f7955"
+      "bytes": 5077,
+      "sha256": "a85cc5b6dd9b04aad067b7ec8d1438db5433d8455d760f9921bcf1b809661604"
     },
     {
       "path": "工具/build_bilingual.py",
@@ -1453,8 +1478,8 @@
     },
     {
       "path": "工具/build_supplements.py",
-      "bytes": 1220,
-      "sha256": "42ae61e53f15ac322b2206dd5fd6b77f244af5fb638511e0f14f8fcdde597df4"
+      "bytes": 1256,
+      "sha256": "e908cb7e4e5e2025f1795595101f2e229ccd9c6cc3db34a3e7da6415c474d80a"
     },
     {
       "path": "工具/build_word.py",
@@ -1463,13 +1488,13 @@
     },
     {
       "path": "工具/check_project.py",
-      "bytes": 5233,
-      "sha256": "675e434270f5dbfd725c203ea3b331f252b17ad628166bbc33a12db648e74430"
+      "bytes": 5231,
+      "sha256": "8d82d0fa4da91b662a9f79ae60835ce8aa15646a9235983550af1238b033e9b7"
     },
     {
       "path": "工具/fetch_supplements.py",
-      "bytes": 1411,
-      "sha256": "07e2b464ae4b200cd5f836e77cb28ed0c08b6b4b4c5f2cee1584752a09564572"
+      "bytes": 1548,
+      "sha256": "f38eaab9af2e75b5ec826d0dec827a4bae9311d8f6b4a7507b56e00b0e4d03d3"
     },
     {
       "path": "工具/requirements.txt",
@@ -1512,14 +1537,19 @@
       "sha256": "baa7a2afb06d93e7e73762194c02e144b88703e9594031b0c26f1d2ebd277e9c"
     },
     {
+      "path": "校对记录/1984-Superinvestors-审核.json",
+      "bytes": 30841,
+      "sha256": "7f9fe593537f1bddda3a9dc593d62670f66d93181e7fe2ca71a502966dc909b5"
+    },
+    {
       "path": "校对记录/1984-Superinvestors-资料说明.md",
-      "bytes": 1120,
-      "sha256": "b41ee489db5b6de0407170d8dc8c5604565ffbb4b815c7f7eb7f976a929ac3d5"
+      "bytes": 1936,
+      "sha256": "b15a2edd4cecfe87ce2826ceec6c16f539fc274658500279c3c0f9009a662557"
     },
     {
       "path": "校对记录/1984.md",
-      "bytes": 439,
-      "sha256": "66054eede574cfaa47f0d2135f013f7194a467d0b00454e320fd22710dac97fb"
+      "bytes": 458,
+      "sha256": "1da4e3a6aa9626788903a3d97ae8b45f7061f52f08218c1b473a63719595833f"
     },
     {
       "path": "校对记录/1985.md",
@@ -1728,18 +1758,18 @@
     },
     {
       "path": "校对记录/Word排版检查.json",
-      "bytes": 860557,
-      "sha256": "475dd73ce76a7a24846f8bb32a2f0a61f5bba026e2795713ebc6e945c975ac7a"
+      "bytes": 874856,
+      "sha256": "b19b379c942bfe41296a024520d99aed8588774e0ad9952d33211e51c02d16f1"
     },
     {
       "path": "校对记录/Word构建清单.json",
-      "bytes": 79144,
-      "sha256": "70c4d3ec62575ffe3d789f2984753d7191690b384ac256dfeddd370a732ea236"
+      "bytes": 80734,
+      "sha256": "8887cc9493b5f17fd3521d5b0f85e871368da4e20be5766a8efac8f3366a2bbd"
     },
     {
       "path": "校对记录/Word生成检查.md",
-      "bytes": 1320,
-      "sha256": "6cf5838e09e90791592a9046887f7b069a3a46498cc1a24b842ef57634940c0a"
+      "bytes": 1415,
+      "sha256": "f3de73c4b2b90187cbcec7f937b20e5ec84efca10a90cf8de8cef9ece85949bd"
     },
     {
       "path": "校对记录/全集审核报告.md",
@@ -1758,13 +1788,13 @@
     },
     {
       "path": "校对记录/总体审查报告.md",
-      "bytes": 4380,
-      "sha256": "ddfcab50b3ff743499bba6031dd0d3948032e3e7775fb4f02b13a755a94b3e70"
+      "bytes": 4767,
+      "sha256": "375ed8a60adafad4f49b0e0c619ff62c32c2f4639b8208fa75dc555aa3581eee"
     },
     {
       "path": "校对记录/总体检查.json",
-      "bytes": 6633,
-      "sha256": "cc46fc9aa30193bf8f8ebe59e0f52987663f17d5ce6c5575c657f2d249b8e6c9"
+      "bytes": 6752,
+      "sha256": "ac83b0911644923a709656656e5265055108e5c17fecbf2bf49a02d84027a532"
     },
     {
       "path": "校对记录/术语表.md",
@@ -1778,13 +1808,13 @@
     },
     {
       "path": "校对记录/补充对齐数据.json",
-      "bytes": 163608,
-      "sha256": "566090fa73ec7afa668f0b03c823692d65b58749bdb8c7ddfdb64de755a43bec"
+      "bytes": 244272,
+      "sha256": "91791e22c4a7e08b16a20792d5944853973f25f02db7307eeeb5e4ed631814ec"
     },
     {
       "path": "校对记录/补充资料清单.json",
-      "bytes": 10467,
-      "sha256": "270960ab99034f7aa44f0cbcba7ec2f778f6ee08fc8450924730fbff404c985b"
+      "bytes": 12047,
+      "sha256": "8e0ec451233dea65b9c1d7965a4e456b5f7fe216dc5b2ec85e70b8d8d6829921"
     },
     {
       "path": "校对记录/补译审核.json",
@@ -1808,8 +1838,8 @@
     },
     {
       "path": "校对记录/项目检查.json",
-      "bytes": 66132,
-      "sha256": "acfc1339e5620e273aafd7cdcb0da04f5a64c9c76429cda1786fb4b5fafd4b49"
+      "bytes": 68031,
+      "sha256": "2caf920b28a751fad66373de7d8306dea80e71f18c259ce17b0829c02df59aac"
     },
     {
       "path": "英文版/1977.docx",
@@ -1880,6 +1910,16 @@
       "path": "英文版/1983.md",
       "bytes": 73845,
       "sha256": "9ab7c0c6293fddd4381be8e2e85b085cac935e5d5464ac5f7f90a86c941f20f4"
+    },
+    {
+      "path": "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx",
+      "bytes": 59930,
+      "sha256": "2afb743767992747af654cfff99c3343cf19a24dfbafc879a927fc118f8cf08c"
+    },
+    {
+      "path": "英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md",
+      "bytes": 41029,
+      "sha256": "142929762686ae9d73c591d779ec6188a9f7edc3d0bb00d1b0db3b00d8840831"
     },
     {
       "path": "英文版/1984.docx",

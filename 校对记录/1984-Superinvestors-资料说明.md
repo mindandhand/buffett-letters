@@ -1,17 +1,23 @@
 # 格雷厄姆—多德村的超级投资者
 
-英文标题：The Superinvestors of Graham-and-Doddsville。作者：沃伦·巴菲特。哥伦比亚商学院页面标注日期：1984年5月17日。
+作者：沃伦·巴菲特。哥伦比亚商学院页面标注日期：1984年5月17日。本篇专题文章与1984财年年度信分开收录。
 
-[哥伦比亚商学院官方原文](https://business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville)
+## 阅读与下载
 
-## 中文导读
+- 中文版：[阅读](../中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md) · [Word](../中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx)
+- 英文版：[阅读](../英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md) · [Word](../英文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx)
+- 中英对照版：[阅读](../中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md) · [Word](../中英对照版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx)
 
-文章用掷硬币的比喻讨论投资成绩与运气的区别，并考察具有共同思想源头、实际持仓却各不相同的投资者。其共同方法，是比较企业价值与股票价格，寻找留有安全余地的买入机会。阅读时应结合文中的业绩表和统计论证。
+[用户提供的18页PDF](../原始资料/1984-05-17-Superinvestors-of-Graham-and-Doddsville.pdf) · [哥伦比亚商学院页面](https://business.columbia.edu/insights/chazen-global-insights/superinvestors-graham-and-doddsville)
 
-## 收录状态
+## 完成与核对
 
-本页提供原文链接及简短导读，尚未收录文章全文、全文译文、完整图表或专题Word，不属于1984财年年度信。收到用户提供的原文PDF或文本后，再制作中文、英文和中英对照全文，并审核附表、脚注及Word版式。
+已完成18页全文翻译与英文整理，保留编者导语、九组业绩表及版权声明。跨页表格和汇总数据重建为26个可编辑表格块。三份Word共75页，完成正文一致性、逐页机器检查及逐页视觉检查，无独立人工终审。
 
-本页不计入已完成的55份全文资料和165份Word。来源核查日期：2026年11月29日。
+表8按“收益率 / 百分位排名”配对，1为最好、100为最差。表9保留空白及NA，1983行的17.1位于9年栏。表2“15年总收益”与“15¾年年化收益率”的不同口径按原件保留。
 
-[1984年度信](../中文版/1984.md) · [项目首页](../README.md)
+阅读版去除浏览器打印页眉和页脚，单语版衔接跨页句子，中英对照版保留原件页码。使用用户提供的PDF作为本次翻译依据，未改动下载目录中的原文件。原文版权声明保留，许可范围仍按[LICENSE](../LICENSE)说明。
+
+[专题审核记录](1984-Superinvestors-审核.json) · [1984年度信](../中文版/1984.md) · [项目首页](../README.md)
+
+完成日期：2026年11月29日。

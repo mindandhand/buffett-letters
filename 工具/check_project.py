@@ -65,7 +65,7 @@ def main():
    source=(ROOT/r['source_file']).resolve();assert source.is_relative_to(ROOT)
    assert source.is_file() and source.read_bytes().startswith(b'%PDF-')
    assert sha(source)==r['sha256'] and source.stat().st_size==r['bytes']
-   assert re.fullmatch(r'202[56]-\d\d-\d\d',r['publication_date'])
+   assert re.fullmatch(r'\d{4}-\d\d-\d\d',r['publication_date'])
    assert r['translation_status'] in ['not_started','in_progress','complete']
    edition_checks=[]
    if r['translation_status']=='not_started':assert r['translated_editions']==[]
