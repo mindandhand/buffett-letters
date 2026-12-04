@@ -49,3 +49,5 @@ python3 工具/check_project.py
 `check_project.py`同时调用`audit_collection.py`，核对56份资料的单语正文与对齐数据、中英对照正文、Markdown表格结构，以及Word与Markdown、已有渲染检查记录的哈希绑定。仅改Markdown后，需先更新对应对齐数据、生成对照版及Word，再重新渲染并更新Word检查记录；校验不会把旧渲染记录当作新稿认证。
 
 1984年专题原件是用户提供的浏览器打印PDF，下载工具仅核验其已有哈希，不会用网页地址替换PDF；缺失时需要恢复用户提供的文件。
+
+大学演讲资料目录与简短中文导读单独维护在`大学演讲/`，不计入56份全文、168份正文Word。更新`大学演讲/README.md`及来源清单后，用`python3 工具/build_university_guide.py`重建目录导读Word，并重新渲染检查；该文件的检查记录为`校对记录/大学演讲补充检查.json`。

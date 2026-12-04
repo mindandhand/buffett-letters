@@ -1,0 +1,53 @@
+{
+  "checked_on": "2026-12-04",
+  "scope": "Editorial university-reading catalogue only; existing 56 full texts / 168 Word editions retain their separate audit.",
+  "campus_entries": 10,
+  "new_campus_entries": 9,
+  "related_omaha_student_visits": 2,
+  "unverified_leads": 1,
+  "new_full_translations": 0,
+  "remote_pdf_links_checked": 4,
+  "word_file": "大学演讲/大学演讲目录与导读.docx",
+  "markdown_file": "大学演讲/README.md",
+  "word_sha256": "7581f74de0f7cfe509c95c6f4cea5cb4a385a0e23cf2854e5a5182c8a9cb6ac1",
+  "markdown_sha256": "dfe544c3ba79224828add4ec909c63765841d555a3036f203c65eb4b3a22514f",
+  "word_pages": 5,
+  "numeric_sequence": "passed",
+  "chinese_character_sequence": "passed",
+  "english_word_sequence": "passed",
+  "word_hyperlink_targets": 24,
+  "local_links": "passed",
+  "blank_pages": 0,
+  "text_outside_page": 0,
+  "visual_review": "All 5 pages viewed at full image size; release render page hashes identical to inspected version.",
+  "videos_fully_watched": false,
+  "full_transcript_verification": false,
+  "independent_human_review": false,
+  "pages": [
+    {
+      "page": 1,
+      "characters": 830,
+      "image_sha256": "92e930a4e8cc47f63339620517907e208630a34b1f90cca72dfbcdb874f3cd31"
+    },
+    {
+      "page": 2,
+      "characters": 802,
+      "image_sha256": "ab5d013014c9de61e5b8c38ca41d69a4b357d8f909cd00f6389a2b135c599045"
+    },
+    {
+      "page": 3,
+      "characters": 894,
+      "image_sha256": "80e831ef547885eb073ad6da9cb65b8ff50b725f7db0601bd3bd010728be1870"
+    },
+    {
+      "page": 4,
+      "characters": 654,
+      "image_sha256": "1db1a74d1448c6b12830c290b59f2676b18672a7d4cc314d13475de57c9a15aa"
+    },
+    {
+      "page": 5,
+      "characters": 236,
+      "image_sha256": "c75c4ac9b443c138bdb3dbc8bf9dbe60f292aabf90d8bef49e67ef6d2dbd439b"
+    }
+  ]
+}

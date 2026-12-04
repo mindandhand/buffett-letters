@@ -1,0 +1,289 @@
+{
+  "checked_on": "2026-12-04",
+  "scope": "Known campus lectures and conversations, plus separately identified Omaha student visits. This is a sourced reading catalogue, not an exhaustive list of all university appearances.",
+  "campus_entries": [
+    {
+      "id": "1984-columbia",
+      "date": "1984-05-17",
+      "school": "哥伦比亚大学",
+      "title": "格雷厄姆与多德村的超级投资者",
+      "status": "全文已译",
+      "kind": "专题演讲文章",
+      "summary": "用共同遵循价值投资理念、却各自独立选股的投资者业绩，回应“长期胜出只是运气”的说法。九组业绩表是论证的一部分，阅读时应连同样本选择条件一起看。",
+      "note": "沿用现有三套全文及Word，不重复计入新增资料。日期沿用哥伦比亚商学院文章页面标注。",
+      "sources": [
+        {
+          "label": "既有中文全文",
+          "url": "../中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.md"
+        },
+        {
+          "label": "中文Word",
+          "url": "../中文版/1984-05-17-Superinvestors-of-Graham-and-Doddsville.docx"
+        },
+        {
+          "label": "专题与三版本入口",
+          "url": "../校对记录/1984-Superinvestors-资料说明.md"
+        }
+      ]
+    },
+    {
+      "id": "1991-notre-dame",
+      "date": "1991年春",
+      "school": "圣母大学",
+      "title": "面向教师及学生的三场讲座",
+      "status": "英文实录与导读",
+      "kind": "轻度编辑的三场实录合辑",
+      "summary": "重点是把股票当作企业所有权，先说明企业为什么值这个价，再决定是否购买。能力、耐心与独立判断要一起发挥作用；找到好主意之后，还要避免用坏主意把成果抵消。",
+      "note": "PDF共48页，开头是整理者摘要，后面是讲座实录；“39页”指实录部分，并非下载文件总页数。原件含听不清、录音结束等标记，不宜把所有句子当成经本人审定的逐字稿。学校档案也登记了1991年春讲座。",
+      "pdf": "1991-Notre-Dame-English.pdf",
+      "sources": [
+        {
+          "label": "英文PDF",
+          "url": "https://tilsonfunds.com/BuffettNotreDame.pdf"
+        },
+        {
+          "label": "圣母大学档案目录",
+          "url": "https://archives.nd.edu/findaids/ead/index/retired/NDP096.HTM"
+        }
+      ],
+      "verified_pdf": {
+        "name": "1991-Notre-Dame-English.pdf",
+        "pages": 48,
+        "bytes": 196789,
+        "sha256": "df79d0102bf3658c48b93326d01e5c95c22a9c5ec3ab4da2e21805bae49874fe",
+        "availability": "source_link_only_in_repository",
+        "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
+      }
+    },
+    {
+      "id": "1994-nebraska",
+      "date": "1994-10-10",
+      "school": "内布拉斯加大学林肯分校",
+      "title": "E J Faulkner Lecture",
+      "status": "英文扫描实录与资料说明",
+      "kind": "带封面及介绍的扫描讲座资料",
+      "summary": "这份资料适合与年度信配合阅读。先读讲座介绍，确认大学商学院与Faulkner讲座背景，再读正文和问答。文件上的传真日期属于流转记录，演讲日期应以题名页为准。",
+      "note": "PDF共26页，题名页明确标注1994年10月10日；当前保存的是Tilson网站提供的扫描版本。本条仅提供阅读说明，未依据扫描件生成逐句中文译文。",
+      "pdf": "1994-10-10-Nebraska-English.pdf",
+      "sources": [
+        {
+          "label": "英文扫描PDF",
+          "url": "https://tilsonfunds.com/BuffettUofNebraskaspeech.pdf"
+        }
+      ],
+      "verified_pdf": {
+        "name": "1994-10-10-Nebraska-English.pdf",
+        "pages": 26,
+        "bytes": 1300295,
+        "sha256": "761600831daf9aa29b94c5233324b688a8e24b3a72a68863099e81cf25e10b33",
+        "availability": "source_link_only_in_repository",
+        "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
+      }
+    },
+    {
+      "id": "1996-north-carolina",
+      "date": "1996年",
+      "school": "北卡罗来纳大学",
+      "title": "面向MBA学生的演讲与问答",
+      "status": "视频与节选线索",
+      "kind": "第三方视频转存及六篇回顾系列入口",
+      "summary": "已找到的回顾涉及所罗门兄弟事件、管理者判断、企业估值与学生提问。适合研究巴菲特怎样把投资原则用于具体经营问题；回顾文章只是原活动的部分呈现。",
+      "note": "年份来自视频说明与回顾系列，本轮未确认具体月日或校方发布页。视频链接已检索到，但未在本轮完整播放；六篇回顾的第一篇不能登记成完整实录。",
+      "sources": [
+        {
+          "label": "视频转存",
+          "url": "https://www.youtube.com/watch?v=zRM5b9zLmQE"
+        },
+        {
+          "label": "六篇回顾系列第一篇",
+          "url": "https://www.gurufocus.com/news/80457/warren-buffett-unc-talk-part-1-of-6"
+        }
+      ]
+    },
+    {
+      "id": "1998-washington",
+      "date": "1998年5月下旬",
+      "school": "华盛顿大学 西雅图",
+      "title": "巴菲特与盖茨对谈",
+      "status": "英文编辑报道与导读",
+      "kind": "财富杂志编辑整理的对谈",
+      "summary": "巴菲特把理性、性格和习惯看成发挥能力的关键，盖茨则从软件行业解释专注与机会。两人的经历不同，但都把成功与持续做自己喜欢的事联系起来。",
+      "note": "17页PDF题头的1998年7月20日是《财富》刊期。导言把现场放在5月下旬的星期五，本目录不将刊期当作活动日期。这里是西雅图University of Washington，不是圣路易斯Washington University。报道经过编辑，不登记为逐字实录。",
+      "pdf": "1998-Washington-Fortune-English.pdf",
+      "publication_date": "1998-07-20",
+      "sources": [
+        {
+          "label": "财富编辑报道英文PDF",
+          "url": "https://tilsonfunds.com/Bill%26WarrenShow.pdf"
+        }
+      ],
+      "verified_pdf": {
+        "name": "1998-Washington-Fortune-English.pdf",
+        "pages": 17,
+        "bytes": 67526,
+        "sha256": "1b0c615bd186676c3074658f9c2561fc9f2d7ce095acd0431bb7a39f7248c77e",
+        "availability": "source_link_only_in_repository",
+        "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
+      }
+    },
+    {
+      "id": "1998-florida",
+      "date": "1998-10-15",
+      "school": "佛罗里达大学",
+      "title": "商学院演讲与MBA问答",
+      "status": "英文实录与导读",
+      "kind": "24页流传实录及校方回顾",
+      "summary": "开场先谈品格与习惯，再用“投资同学未来收入”的设问，让学生想清楚自己欣赏什么样的人。随后讨论企业理解、估值和投资心态。它把职业选择与投资判断放在同一个理性框架下。",
+      "note": "校方2019年回顾确认1998年到访；10月15日见实录题名。流传稿在诚信、聪明与精力的段落有first two与后文不一致的文字，应保留异文并对照录音，不据此改成“前两项缺一不可”。",
+      "pdf": "1998-10-15-Florida-English.pdf",
+      "sources": [
+        {
+          "label": "英文实录PDF",
+          "url": "https://tilsonfunds.com/BuffettUofFloridaspeech.pdf"
+        },
+        {
+          "label": "佛罗里达大学回顾",
+          "url": "https://warrington.ufl.edu/news/warren-buffett-to-mba-students-this-is-what-sets-apart-a-big-winner-from-the-rest-of-the-pack/"
+        }
+      ],
+      "verified_pdf": {
+        "name": "1998-10-15-Florida-English.pdf",
+        "pages": 24,
+        "bytes": 132537,
+        "sha256": "38e7192ffe37eedfba26bc643f668c2268251d33611a4e23591a98a231499a74",
+        "availability": "source_link_only_in_repository",
+        "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
+      }
+    },
+    {
+      "id": "2001-georgia",
+      "date": "2001-07-18",
+      "school": "佐治亚大学",
+      "title": "Terry Leadership Speaker Series",
+      "status": "校方视频与实录节选入口",
+      "kind": "学校频道视频及第三方分篇转录",
+      "summary": "学生提问前有简短开场。已核对的文字入口保留了试麦与内布拉斯加橄榄球队的笑话，可用来体会巴菲特怎样先拉近距离，再进入商业话题。",
+      "note": "活动日期见Terry商学院官方频道视频说明。视频上传日期不是演讲日期；GuruFocus链接标明Part 1，不能把这一篇当作全场。视频未在本轮完整播放或逐句核验字幕。",
+      "sources": [
+        {
+          "label": "Terry商学院官方视频",
+          "url": "https://www.youtube.com/watch?v=2a9Lx9J8uSs"
+        },
+        {
+          "label": "英文实录第一部分",
+          "url": "https://www.gurufocus.com/news/217042/warren-buffett-speech-to-university-of-georgia-students-part-1-archive-2001"
+        }
+      ]
+    },
+    {
+      "id": "2005-nebraska",
+      "date": "2005-09-30",
+      "school": "内布拉斯加大学林肯分校",
+      "title": "巴菲特与盖茨重返校园",
+      "status": "校方活动记录与导读",
+      "kind": "学生论坛及电视节目相关活动",
+      "summary": "两人与商学院学生进行即席问答，是校园交流而非年度股东大会。学校事后报道记载了90分钟问答，并把盖茨另行介绍技术愿景的活动分开叙述。阅读时要注意区分同日不同环节。",
+      "note": "活动日期由校方预告与事后校报交叉确认。本轮没有获得可核验的全场逐字稿，也未把活动报道当作实录。",
+      "sources": [
+        {
+          "label": "校方事后报道",
+          "url": "https://scarlet.unl.edu/scarlet/archive/2005/10/06/index.html"
+        },
+        {
+          "label": "校方活动预告",
+          "url": "https://newsroom.unl.edu/releases/2005/09/01/Warren%2BBuffett%2C%2BBill%2BGates%2Bto%2Btalk%2Bto%2BUNL%2Bstudents%2BSept.%2B30"
+        }
+      ]
+    },
+    {
+      "id": "2009-columbia",
+      "date": "2009-11-12",
+      "school": "哥伦比亚大学",
+      "title": "巴菲特与盖茨学生论坛",
+      "status": "校方活动记录与导读",
+      "kind": "社区论坛问答",
+      "summary": "校方记录称，两人用约一小时回答学生问题，长期看待美国经济繁荣是主要话题。该记录可确认活动背景，篇幅很短，不能代替问答内容本身。",
+      "note": "校方页面发表于11月13日，正文明确说论坛在11月12日举行。两日期分开登记，未把次日的报道日期当作活动日。",
+      "sources": [
+        {
+          "label": "哥伦比亚商学院活动记录",
+          "url": "https://business.columbia.edu/press-release/cbs-press-releases/buffett-and-gates-energy-and-optimism"
+        }
+      ]
+    },
+    {
+      "id": "2017-columbia",
+      "date": "2017-01-27",
+      "school": "哥伦比亚大学",
+      "title": "巴菲特与盖茨学生对谈",
+      "status": "校方报道与视频入口",
+      "kind": "Charlie Rose主持的校园对谈",
+      "summary": "话题从友谊、阅读和格雷厄姆的影响，延伸到职业选择、慈善及技术进步。巴菲特谈到，提高生产率带来更多财富时，也要让受到冲击的人有机会分享成果。",
+      "note": "校方报道提供同日活动日期及嵌入视频。本轮以报道形成简短导读，未完整观看视频，也没有把报道改写成“完整演讲稿”。",
+      "sources": [
+        {
+          "label": "校方报道及视频入口",
+          "url": "https://business.columbia.edu/insights/chazen-global-insights/old-friends-warren-buffett-51-and-bill-gates-speak-students"
+        }
+      ]
+    }
+  ],
+  "student_visits": [
+    {
+      "id": "2005-kansas-omaha",
+      "date": "2005-12-02",
+      "school": "堪萨斯大学学生",
+      "title": "伯克希尔总部问答笔记",
+      "status": "相关学生访问笔记",
+      "kind": "奥马哈来访 不是校园演讲",
+      "summary": "笔记记录学生在伯克希尔总部的提问，涉及工作动力、财富与人生。本条单独列在学生访问中，避免误称巴菲特在堪萨斯大学校园演讲。",
+      "note": "转载者说明作者不详；原笔记称依靠速记和记忆，并与同学交叉核对，明确不是准确逐字引语。",
+      "sources": [
+        {
+          "label": "学生访问笔记",
+          "url": "https://www.rbcpa.com/warren-e-buffett/university-of-kansas-business-school-students-qa-with-warren-buffett-at-berkshire-headquarters-december-2-2005/"
+        }
+      ]
+    },
+    {
+      "id": "2008-wharton-omaha",
+      "date": "2008年春",
+      "school": "沃顿商学院学生",
+      "title": "奥马哈访问与问答",
+      "status": "校方报道",
+      "kind": "奥马哈来访 不是校园演讲",
+      "summary": "校刊记载学生在奥马哈参观企业、到伯克希尔总部提问，并与巴菲特共进午餐。这类活动很有阅读价值，但发生地不在沃顿校园。",
+      "note": "报道刊于2008年夏，正文说学生在当年春季来访；本轮没有确认具体月日。",
+      "sources": [
+        {
+          "label": "沃顿校刊报道",
+          "url": "https://magazine.wharton.upenn.edu/issues/summer-2008/wharton-now-36/"
+        }
+      ]
+    }
+  ],
+  "unverified_leads": [
+    {
+      "id": "1999-wharton",
+      "date": "1999年4月刊期",
+      "school": "沃顿商学院",
+      "title": "Warren Buffett on Investing and Leadership",
+      "status": "待核验",
+      "note": "旧资料索引指向Wharton Leadership Digest 1999年4月号，原链接当前未能读到正文。尚不能确认演讲日期、地点和材料完整性，不纳入已确认校园条目。",
+      "sources": [
+        {
+          "label": "旧刊链接",
+          "url": "https://leadership.wharton.upenn.edu/digest/04-99.shtml"
+        },
+        {
+          "label": "线索索引",
+          "url": "https://warrenbuffettresource.wordpress.com/articles/covered-by-other-sources/"
+        }
+      ]
+    }
+  ],
+  "completed_full_translations": 1,
+  "new_full_translations": 0,
+  "new_remote_pdf_links_checked": 4,
+  "word_guide": "大学演讲目录与导读.docx"
+}

@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 19528,
-      "sha256": "65985a50b725e46b94c349547ddbd8c60881e8a18f62d4308e8b768d3b4a614d"
+      "bytes": 20363,
+      "sha256": "033da987341a8a59e73a44c3a12b3bcc88e5f454ad924c1a9d8d064be8d2cc8c"
     },
     {
       "path": "中文版/1977.docx",
@@ -1462,9 +1462,24 @@
       "sha256": "6266026c79a4ce59dcd94b8ae3f44a7cb48847c9f489a5417dcb97ab035003a0"
     },
     {
+      "path": "大学演讲/README.md",
+      "bytes": 10650,
+      "sha256": "dfe544c3ba79224828add4ec909c63765841d555a3036f203c65eb4b3a22514f"
+    },
+    {
+      "path": "大学演讲/大学演讲目录与导读.docx",
+      "bytes": 43028,
+      "sha256": "7581f74de0f7cfe509c95c6f4cea5cb4a385a0e23cf2854e5a5182c8a9cb6ac1"
+    },
+    {
+      "path": "大学演讲/来源清单.json",
+      "bytes": 14618,
+      "sha256": "1a83c970d4af2213ed6117223b2b64f6cc1147590079002b1dc1065ec6cbe134"
+    },
+    {
       "path": "工具/README.md",
-      "bytes": 2763,
-      "sha256": "951371087d41a92bf34801dbeca542b85d4ba1e186359b9af13da3f9f3a62252"
+      "bytes": 3104,
+      "sha256": "2497f7bfc485f35c147819ecec07aa9fadb8714d1492a70b2fbd8970ec465787"
     },
     {
       "path": "工具/audit_collection.py",
@@ -1480,6 +1495,11 @@
       "path": "工具/build_supplements.py",
       "bytes": 1256,
       "sha256": "e908cb7e4e5e2025f1795595101f2e229ccd9c6cc3db34a3e7da6415c474d80a"
+    },
+    {
+      "path": "工具/build_university_guide.py",
+      "bytes": 1628,
+      "sha256": "6fee1372bce9a3dfd0f5969bb70de243e24d76eef529ee2120a3909995816ccb"
     },
     {
       "path": "工具/build_word.py",
@@ -1775,6 +1795,11 @@
       "path": "校对记录/全集审核报告.md",
       "bytes": 3403,
       "sha256": "5dc82dc991d798ee5c9b1400ce1fa92604a9978d15ed54e5a50cfc975a5e6465"
+    },
+    {
+      "path": "校对记录/大学演讲补充检查.json",
+      "bytes": 1826,
+      "sha256": "f349e8869e7904d5e3129bb387d114c3526689103af1f64804cc03017033fe68"
     },
     {
       "path": "校对记录/对齐数据.json",
