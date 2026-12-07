@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20363,
-      "sha256": "033da987341a8a59e73a44c3a12b3bcc88e5f454ad924c1a9d8d064be8d2cc8c"
+      "bytes": 20705,
+      "sha256": "91312c19fda9f0a7fb4d0c269151d7019cc6bf4ac551cd92b2e9e0c4cab08fe7"
     },
     {
       "path": "中文版/1977.docx",
@@ -1462,24 +1462,104 @@
       "sha256": "6266026c79a4ce59dcd94b8ae3f44a7cb48847c9f489a5417dcb97ab035003a0"
     },
     {
+      "path": "大学演讲/1991-Notre-Dame-中文全文.docx",
+      "bytes": 81470,
+      "sha256": "cb0c095e873029ff78a043537ae5aaf20fd5af6a001c78405204e4353054276b"
+    },
+    {
+      "path": "大学演讲/1991-Notre-Dame-中文全文.md",
+      "bytes": 100263,
+      "sha256": "c0a2ebdc547d5336235da641a43c2d9b0a3421719e63fa20776412fedcfdc545"
+    },
+    {
+      "path": "大学演讲/1994-10-10-Nebraska-中文全文.docx",
+      "bytes": 67756,
+      "sha256": "f67721a89b6c0ef2ad510123646cf647e8176ccf4a7b85d93dfc37eb1230c221"
+    },
+    {
+      "path": "大学演讲/1994-10-10-Nebraska-中文全文.md",
+      "bytes": 67944,
+      "sha256": "296fda9b5311f9d488d120fd38f77d163d0973dc626383b97cf7ee3fbdff5e81"
+    },
+    {
+      "path": "大学演讲/1996-North-Carolina-回顾第一篇-中文.docx",
+      "bytes": 39138,
+      "sha256": "fb1d57f457d1240b8b1314626cc28a9692b451313cf2a0f90d2dd4a1b6144ed0"
+    },
+    {
+      "path": "大学演讲/1996-North-Carolina-回顾第一篇-中文.md",
+      "bytes": 3932,
+      "sha256": "e8b7003afac2823f39d6d8d3b24078ec6974e17f8b38d73ee9da8914ae95648d"
+    },
+    {
+      "path": "大学演讲/1998-10-15-Florida-中文全文.docx",
+      "bytes": 65496,
+      "sha256": "3cc5deae373dfa140610a049833312fa08658cf3132717818f606eeafce0e37c"
+    },
+    {
+      "path": "大学演讲/1998-10-15-Florida-中文全文.md",
+      "bytes": 64093,
+      "sha256": "f7731b909755af44e582332b94fa1da95b93fbdefe135499cef52eb873f7f012"
+    },
+    {
+      "path": "大学演讲/1998-Florida-校方回顾-中文.docx",
+      "bytes": 37452,
+      "sha256": "9d5f6faae2b8406575440f3ccfb3890b2d8b7cdd88df3ee9d1e740822c5e67a0"
+    },
+    {
+      "path": "大学演讲/1998-Florida-校方回顾-中文.md",
+      "bytes": 909,
+      "sha256": "ca06634956dc6d2a160d07463ec016f856287c82f89e0c5c0bc4479ffe93d8a7"
+    },
+    {
+      "path": "大学演讲/1998-Washington-中文全文.docx",
+      "bytes": 56581,
+      "sha256": "046910e04e84364a93852ed402d09b428874e3a250491f9ecc5588ede7348e88"
+    },
+    {
+      "path": "大学演讲/1998-Washington-中文全文.md",
+      "bytes": 41795,
+      "sha256": "a56cb34a4094a550d11bd76e00ec13e09606561d8d77eed02134c6a3eff98a6d"
+    },
+    {
+      "path": "大学演讲/2001-Georgia-实录第一部分-中文.docx",
+      "bytes": 51729,
+      "sha256": "ad3a9193fe2eb2d62af4463e98df6aeb40f2784637385413a62fbc8dc854b120"
+    },
+    {
+      "path": "大学演讲/2001-Georgia-实录第一部分-中文.md",
+      "bytes": 31407,
+      "sha256": "71aaafafc86964b68f65324ab48394de8636c227e7be84d37aa14d407315c345"
+    },
+    {
+      "path": "大学演讲/2005-Nebraska-校报报道-中文.docx",
+      "bytes": 37503,
+      "sha256": "936465d18a14b99b6cad537dc0dccff05ac321043de9740a4d5f23e0fca48121"
+    },
+    {
+      "path": "大学演讲/2005-Nebraska-校报报道-中文.md",
+      "bytes": 940,
+      "sha256": "3e46b545cf87ddb66c7887d92661a156cf5152e758b0c6468244bcd21837513e"
+    },
+    {
       "path": "大学演讲/README.md",
-      "bytes": 10650,
-      "sha256": "dfe544c3ba79224828add4ec909c63765841d555a3036f203c65eb4b3a22514f"
+      "bytes": 12660,
+      "sha256": "66c5b3c51aebd657525a3c57c9082f9f063b1ae98555c4fbc3c8b8a58efd47be"
     },
     {
       "path": "大学演讲/大学演讲目录与导读.docx",
-      "bytes": 43028,
-      "sha256": "7581f74de0f7cfe509c95c6f4cea5cb4a385a0e23cf2854e5a5182c8a9cb6ac1"
+      "bytes": 43812,
+      "sha256": "a1af790152860b4761797c0b595617088d74b5546d72a34a01dab0ff1b98ba73"
     },
     {
       "path": "大学演讲/来源清单.json",
-      "bytes": 14618,
-      "sha256": "1a83c970d4af2213ed6117223b2b64f6cc1147590079002b1dc1065ec6cbe134"
+      "bytes": 22058,
+      "sha256": "2b5834ee881edc83ca053262437fda6170931c447778ccfaeec0f0ab63a9dc4e"
     },
     {
       "path": "工具/README.md",
-      "bytes": 3104,
-      "sha256": "2497f7bfc485f35c147819ecec07aa9fadb8714d1492a70b2fbd8970ec465787"
+      "bytes": 3812,
+      "sha256": "ca67065f43338104a4abf9a9a35c6b961e3ecf33343ffb40f8351f9506373e1a"
     },
     {
       "path": "工具/audit_collection.py",
@@ -1498,8 +1578,8 @@
     },
     {
       "path": "工具/build_university_guide.py",
-      "bytes": 1628,
-      "sha256": "6fee1372bce9a3dfd0f5969bb70de243e24d76eef529ee2120a3909995816ccb"
+      "bytes": 1697,
+      "sha256": "9e311dd45173e7f49c8b39ede21538053ab63ce7e7166604ffc587e7b31bf8b2"
     },
     {
       "path": "工具/build_word.py",
@@ -1508,8 +1588,13 @@
     },
     {
       "path": "工具/check_project.py",
-      "bytes": 5231,
-      "sha256": "8d82d0fa4da91b662a9f79ae60835ce8aa15646a9235983550af1238b033e9b7"
+      "bytes": 6468,
+      "sha256": "45927a5821e9d7ac24ec8f3765443091388111b1ca2740a06a5994f41043033c"
+    },
+    {
+      "path": "工具/download_university_sources.py",
+      "bytes": 6461,
+      "sha256": "3e336af473957e5039c0f73a713697ea7b335d5c1abb032812c882969455e5a3"
     },
     {
       "path": "工具/fetch_supplements.py",
@@ -1797,9 +1882,14 @@
       "sha256": "5dc82dc991d798ee5c9b1400ce1fa92604a9978d15ed54e5a50cfc975a5e6465"
     },
     {
+      "path": "校对记录/大学演讲翻译审核.json",
+      "bytes": 35043,
+      "sha256": "5d34466a53a215bfa5cfcfc7128e35ae935aeabc59a1ea1c714fae06d5c4da8c"
+    },
+    {
       "path": "校对记录/大学演讲补充检查.json",
-      "bytes": 1826,
-      "sha256": "f349e8869e7904d5e3129bb387d114c3526689103af1f64804cc03017033fe68"
+      "bytes": 2020,
+      "sha256": "60485b7fff87bf26a13efbdafbdac67efef3f7722da6970df9b2d93bc1b00893"
     },
     {
       "path": "校对记录/对齐数据.json",
@@ -1863,8 +1953,8 @@
     },
     {
       "path": "校对记录/项目检查.json",
-      "bytes": 68031,
-      "sha256": "2caf920b28a751fad66373de7d8306dea80e71f18c259ce17b0829c02df59aac"
+      "bytes": 72448,
+      "sha256": "96bf70e8106247594a61030e1c1d7c7437dff884713d7f52edb444eb6bc6fded"
     },
     {
       "path": "英文版/1977.docx",

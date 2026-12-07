@@ -1,53 +1,55 @@
 {
-  "checked_on": "2026-12-04",
-  "scope": "Editorial university-reading catalogue only; existing 56 full texts / 168 Word editions retain their separate audit.",
+  "checked_on": "2026-12-07",
+  "scope": "Editorial university-reading catalogue only; main 56 full texts / 168 Word editions retain their separate audit; Additional Chinese university documents have their own audit.",
   "campus_entries": 10,
   "new_campus_entries": 9,
   "related_omaha_student_visits": 2,
   "unverified_leads": 1,
-  "new_full_translations": 0,
+  "new_full_translations": 4,
+  "new_chinese_documents": 8,
+  "new_chinese_word_pages": 98,
   "remote_pdf_links_checked": 4,
   "word_file": "大学演讲/大学演讲目录与导读.docx",
   "markdown_file": "大学演讲/README.md",
-  "word_sha256": "7581f74de0f7cfe509c95c6f4cea5cb4a385a0e23cf2854e5a5182c8a9cb6ac1",
-  "markdown_sha256": "dfe544c3ba79224828add4ec909c63765841d555a3036f203c65eb4b3a22514f",
+  "word_sha256": "a1af790152860b4761797c0b595617088d74b5546d72a34a01dab0ff1b98ba73",
+  "markdown_sha256": "66c5b3c51aebd657525a3c57c9082f9f063b1ae98555c4fbc3c8b8a58efd47be",
   "word_pages": 5,
   "numeric_sequence": "passed",
   "chinese_character_sequence": "passed",
   "english_word_sequence": "passed",
-  "word_hyperlink_targets": 24,
+  "word_hyperlink_targets": 41,
   "local_links": "passed",
   "blank_pages": 0,
   "text_outside_page": 0,
-  "visual_review": "All 5 pages viewed at full image size; release render page hashes identical to inspected version.",
+  "visual_review": "All final pages viewed at full image size; hashes bound to this inspection.",
   "videos_fully_watched": false,
-  "full_transcript_verification": false,
+  "full_transcript_verification": "本批8份译本另见大学演讲翻译审核.json；系列部分和短报道不等于全场实录",
   "independent_human_review": false,
   "pages": [
     {
       "page": 1,
-      "characters": 830,
-      "image_sha256": "92e930a4e8cc47f63339620517907e208630a34b1f90cca72dfbcdb874f3cd31"
+      "characters": 815,
+      "image_sha256": "cdecbbf882f36d0dd2863bca56abe394c479755eb0a7f42c3cd8eca6635c6729"
     },
     {
       "page": 2,
-      "characters": 802,
-      "image_sha256": "ab5d013014c9de61e5b8c38ca41d69a4b357d8f909cd00f6389a2b135c599045"
+      "characters": 992,
+      "image_sha256": "8f4dda7c089f0ce32802ba16437af0d058826c99a1e2d106adeaa91fe8c652ab"
     },
     {
       "page": 3,
-      "characters": 894,
-      "image_sha256": "80e831ef547885eb073ad6da9cb65b8ff50b725f7db0601bd3bd010728be1870"
+      "characters": 959,
+      "image_sha256": "08086880e8f263302d522c2ca5b04f96526c491d2269011069ebcd8fdd68652b"
     },
     {
       "page": 4,
-      "characters": 654,
-      "image_sha256": "1db1a74d1448c6b12830c290b59f2676b18672a7d4cc314d13475de57c9a15aa"
+      "characters": 750,
+      "image_sha256": "07b9cc90a08df7fa251d796931be5cd7903eeb0c7cb3eaf57c78842296887c2d"
     },
     {
       "page": 5,
-      "characters": 236,
-      "image_sha256": "c75c4ac9b443c138bdb3dbc8bf9dbe60f292aabf90d8bef49e67ef6d2dbd439b"
+      "characters": 464,
+      "image_sha256": "9a79a992dc725befa616f893664e9add0cd023d673e6003682367a663dd552d3"
     }
   ]
 }

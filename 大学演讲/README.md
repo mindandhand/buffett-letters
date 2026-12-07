@@ -1,25 +1,25 @@
 # 巴菲特大学演讲目录与导读
 
-整理日期：2026年12月4日。
+整理日期：2026年12月7日。
 
-这里汇集10组大学演讲和校园对谈资料，其中1984年哥伦比亚大学专题已有三套全文；新增9组来源入口与中文导读。另列2次发生在奥马哈的大学生访问，以及1条待核验线索。这是一份持续补充的阅读目录，尚非所有大学活动的全集。
+这里汇集10组大学演讲和校园对谈资料，其中1984年哥伦比亚大学专题已有三套全文；其余9组按实际取得的材料逐步补充。另列2次奥马哈学生访问及1条待核验线索，尚非大学活动全集。
 
-新增内容是资料说明和中文概述，不是逐句全文翻译。4份英文PDF已核对文件页数及题名，提供来源网站下载链接；其余条目按视频、报道或节选标明状态。已译全文仍为56份、168份Word，本目录Word另计。
+本批已生成8份中文Word，共98页：4份完整PDF文本，2份已下载系列的第一篇或第一部分，2份校方短报道。圣母大学译本涵盖PDF第10至48页三场实录，不重复收入前9页选摘；华盛顿大学材料是《财富》编辑报道。1996、2001、2005年均未登记为全场译完。本批英文整理版与中英对照Word尚未生成。新增译本和本目录Word单独统计，不计入主文库56份资料、168份三版本Word。
 
-[下载目录与导读Word](大学演讲目录与导读.docx) · [来源清单](来源清单.json) · [项目首页](../README.md)
+[翻译审核记录](../校对记录/大学演讲翻译审核.json) · [下载目录与导读Word](大学演讲目录与导读.docx) · [来源清单](来源清单.json) · [项目首页](../README.md)
 
 ## 校园资料一览
 
 | 时间 | 学校 | 内容 | 当前材料 |
 | --- | --- | --- | --- |
 | 1984-05-17 | 哥伦比亚大学 | 格雷厄姆与多德村的超级投资者 | 全文已译 |
-| 1991年春 | 圣母大学 | 面向教师及学生的三场讲座 | 英文实录与导读 |
-| 1994-10-10 | 内布拉斯加大学林肯分校 | E J Faulkner Lecture | 英文扫描实录与资料说明 |
-| 1996年 | 北卡罗来纳大学 | 面向MBA学生的演讲与问答 | 视频与节选线索 |
-| 1998年5月下旬 | 华盛顿大学 西雅图 | 巴菲特与盖茨对谈 | 英文编辑报道与导读 |
-| 1998-10-15 | 佛罗里达大学 | 商学院演讲与MBA问答 | 英文实录与导读 |
-| 2001-07-18 | 佐治亚大学 | Terry Leadership Speaker Series | 校方视频与实录节选入口 |
-| 2005-09-30 | 内布拉斯加大学林肯分校 | 巴菲特与盖茨重返校园 | 校方活动记录与导读 |
+| 1991年春 | 圣母大学 | 面向教师及学生的三场讲座 | 三场讲座实录中文已译 |
+| 1994-10-10 | 内布拉斯加大学林肯分校 | E J Faulkner Lecture | 26页扫描材料中文已译 |
+| 1996年 | 北卡罗来纳大学 | 面向MBA学生的演讲与问答 | 回顾第一篇中文已译 全场待补 |
+| 1998年5月下旬 | 华盛顿大学 西雅图 | 巴菲特与盖茨对谈 | 财富编辑报道中文已译 |
+| 1998-10-15 | 佛罗里达大学 | 商学院演讲与MBA问答 | 讲座实录中文已译 |
+| 2001-07-18 | 佐治亚大学 | Terry Leadership Speaker Series | 实录第一部分中文已译 全场待补 |
+| 2005-09-30 | 内布拉斯加大学林肯分校 | 巴菲特与盖茨重返校园 | 校报短文中文已译 全场待补 |
 | 2009-11-12 | 哥伦比亚大学 | 巴菲特与盖茨学生论坛 | 校方活动记录与导读 |
 | 2017-01-27 | 哥伦比亚大学 | 巴菲特与盖茨学生对谈 | 校方报道与视频入口 |
 
@@ -39,27 +39,29 @@
 
 PDF共48页，开头是整理者摘要，后面是讲座实录；“39页”指实录部分，并非下载文件总页数。原件含听不清、录音结束等标记，不宜把所有句子当成经本人审定的逐字稿。学校档案也登记了1991年春讲座。
 
-下载文件页数：48页。
+已完整翻译PDF第10至48页的三场讲座实录，共39页原文；前9页为整理者重复选摘，未重复收入。中文Word为31页。
 
-[英文PDF](https://tilsonfunds.com/BuffettNotreDame.pdf) · [圣母大学档案目录](https://archives.nd.edu/findaids/ead/index/retired/NDP096.HTM)
+[英文PDF](https://tilsonfunds.com/BuffettNotreDame.pdf) · [圣母大学档案目录](https://archives.nd.edu/findaids/ead/index/retired/NDP096.HTM) · [圣母大学中文全文](1991-Notre-Dame-中文全文.md) · [圣母大学中文Word](1991-Notre-Dame-中文全文.docx)
 
 ### 1994-10-10 内布拉斯加大学林肯分校
 
 E J Faulkner Lecture。这份资料适合与年度信配合阅读。先读讲座介绍，确认大学商学院与Faulkner讲座背景，再读正文和问答。文件上的传真日期属于流转记录，演讲日期应以题名页为准。
 
-PDF共26页，题名页明确标注1994年10月10日；当前保存的是Tilson网站提供的扫描版本。本条仅提供阅读说明，未依据扫描件生成逐句中文译文。
+PDF共26页，题名页明确标注1994年10月10日。已通过OCR辅助并对照扫描件，译完封面文字、人物及主持人介绍、开场和全部问答，传真流转信息不作正文。
 
-下载文件页数：26页。
+全文覆盖26页扫描件文字，包括封面、人物及主持人介绍、开场和全部问答；传真页眉页脚与装饰校徽不收入。 中文Word为22页。
 
-[英文扫描PDF](https://tilsonfunds.com/BuffettUofNebraskaspeech.pdf)
+[英文扫描PDF](https://tilsonfunds.com/BuffettUofNebraskaspeech.pdf) · [内布拉斯加1994中文译文](1994-10-10-Nebraska-中文全文.md) · [内布拉斯加1994中文Word](1994-10-10-Nebraska-中文全文.docx)
 
 ### 1996年 北卡罗来纳大学
 
 面向MBA学生的演讲与问答。已找到的回顾涉及所罗门兄弟事件、管理者判断、企业估值与学生提问。适合研究巴菲特怎样把投资原则用于具体经营问题；回顾文章只是原活动的部分呈现。
 
-年份来自视频说明与回顾系列，本轮未确认具体月日或校方发布页。视频链接已检索到，但未在本轮完整播放；六篇回顾的第一篇不能登记成完整实录。
+已下载的六篇系列第一篇完整译完，保留回顾作者叙述，不当作巴菲特全场逐字稿。尚未收齐其余五篇。
 
-[视频转存](https://www.youtube.com/watch?v=zRM5b9zLmQE) · [六篇回顾系列第一篇](https://www.gurufocus.com/news/80457/warren-buffett-unc-talk-part-1-of-6)
+已下载六篇回顾系列的第一篇正文完整译完；不是全场实录，未声称六篇已收齐。 中文Word为2页。
+
+[视频转存](https://www.youtube.com/watch?v=zRM5b9zLmQE) · [六篇回顾系列第一篇](https://www.gurufocus.com/news/80457/warren-buffett-unc-talk-part-1-of-6) · [北卡罗来纳中文译文](1996-North-Carolina-回顾第一篇-中文.md) · [北卡罗来纳中文Word](1996-North-Carolina-回顾第一篇-中文.docx)
 
 ### 1998年5月下旬 华盛顿大学 西雅图
 
@@ -67,9 +69,9 @@ PDF共26页，题名页明确标注1994年10月10日；当前保存的是Tilson�
 
 17页PDF题头的1998年7月20日是《财富》刊期。导言把现场放在5月下旬的星期五，本目录不将刊期当作活动日期。这里是西雅图University of Washington，不是圣路易斯Washington University。报道经过编辑，不登记为逐字实录。
 
-下载文件页数：17页。
+已完整翻译17页《财富》编辑报道，包括导言及七组话题问答；它不是未经编辑的现场逐字稿。中文Word为13页。
 
-[财富编辑报道英文PDF](https://tilsonfunds.com/Bill%26WarrenShow.pdf)
+[财富编辑报道英文PDF](https://tilsonfunds.com/Bill%26WarrenShow.pdf) · [华盛顿大学中文全文](1998-Washington-中文全文.md) · [华盛顿大学中文Word](1998-Washington-中文全文.docx)
 
 ### 1998-10-15 佛罗里达大学
 
@@ -77,25 +79,29 @@ PDF共26页，题名页明确标注1994年10月10日；当前保存的是Tilson�
 
 校方2019年回顾确认1998年到访；10月15日见实录题名。流传稿在诚信、聪明与精力的段落有first two与后文不一致的文字，应保留异文并对照录音，不据此改成“前两项缺一不可”。
 
-下载文件页数：24页。
+已完整翻译24页流传实录，保留开场、问答、幽默及录音标记，并标注原稿的数字、单位及语句疑点。中文Word为18页。
 
-[英文实录PDF](https://tilsonfunds.com/BuffettUofFloridaspeech.pdf) · [佛罗里达大学回顾](https://warrington.ufl.edu/news/warren-buffett-to-mba-students-this-is-what-sets-apart-a-big-winner-from-the-rest-of-the-pack/)
+[英文实录PDF](https://tilsonfunds.com/BuffettUofFloridaspeech.pdf) · [佛罗里达大学回顾](https://warrington.ufl.edu/news/warren-buffett-to-mba-students-this-is-what-sets-apart-a-big-winner-from-the-rest-of-the-pack/) · [佛罗里达大学中文全文](1998-10-15-Florida-中文全文.md) · [佛罗里达大学中文Word](1998-10-15-Florida-中文全文.docx) · [佛罗里达校方回顾中文](1998-Florida-校方回顾-中文.md) · [佛罗里达校方回顾Word](1998-Florida-校方回顾-中文.docx)
 
 ### 2001-07-18 佐治亚大学
 
 Terry Leadership Speaker Series。学生提问前有简短开场。已核对的文字入口保留了试麦与内布拉斯加橄榄球队的笑话，可用来体会巴菲特怎样先拉近距离，再进入商业话题。
 
-活动日期见Terry商学院官方频道视频说明。视频上传日期不是演讲日期；GuruFocus链接标明Part 1，不能把这一篇当作全场。视频未在本轮完整播放或逐句核验字幕。
+已下载实录第一部分的68个文本段均已翻译，包含主持人介绍、开场与所载问答；尚未收齐整场。
 
-[Terry商学院官方视频](https://www.youtube.com/watch?v=2a9Lx9J8uSs) · [英文实录第一部分](https://www.gurufocus.com/news/217042/warren-buffett-speech-to-university-of-georgia-students-part-1-archive-2001)
+已下载实录第一部分全文，68个原文文本段均有译文；不是全场实录。 中文Word为10页。
+
+[Terry商学院官方视频](https://www.youtube.com/watch?v=2a9Lx9J8uSs) · [英文实录第一部分](https://www.gurufocus.com/news/217042/warren-buffett-speech-to-university-of-georgia-students-part-1-archive-2001) · [佐治亚中文译文](2001-Georgia-实录第一部分-中文.md) · [佐治亚中文Word](2001-Georgia-实录第一部分-中文.docx)
 
 ### 2005-09-30 内布拉斯加大学林肯分校
 
 巴菲特与盖茨重返校园。两人与商学院学生进行即席问答，是校园交流而非年度股东大会。学校事后报道记载了90分钟问答，并把盖茨另行介绍技术愿景的活动分开叙述。阅读时要注意区分同日不同环节。
 
-活动日期由校方预告与事后校报交叉确认。本轮没有获得可核验的全场逐字稿，也未把活动报道当作实录。
+已翻译下载校报首页Big Men on Campus图文说明，明确记载92名学生、90分钟问答；未取得全场逐字稿。
 
-[校方事后报道](https://scarlet.unl.edu/scarlet/archive/2005/10/06/index.html) · [校方活动预告](https://newsroom.unl.edu/releases/2005/09/01/Warren%2BBuffett%2C%2BBill%2BGates%2Bto%2Btalk%2Bto%2BUNL%2Bstudents%2BSept.%2B30)
+校报首页Big Men on Campus完整图文说明；不包含无关新闻和未下载的全场问答。 中文Word为1页。
+
+[校方事后报道](https://scarlet.unl.edu/scarlet/archive/2005/10/06/index.html) · [校方活动预告](https://newsroom.unl.edu/releases/2005/09/01/Warren%2BBuffett%2C%2BBill%2BGates%2Bto%2Btalk%2Bto%2BUNL%2Bstudents%2BSept.%2B30) · [内布拉斯加2005中文译文](2005-Nebraska-校报报道-中文.md) · [内布拉斯加2005中文Word](2005-Nebraska-校报报道-中文.docx)
 
 ### 2009-11-12 哥伦比亚大学
 
@@ -141,6 +147,6 @@ Warren Buffett on Investing and Leadership。旧资料索引指向Wharton Leader
 
 ## 怎样阅读这些资料
 
-先读1984年哥伦比亚大学专题，了解价格与价值、安全边际和业绩证据；再读1991年圣母大学与1998年佛罗里达大学的实录入口，观察这些原则怎样进入企业判断和个人选择。随后可比较巴菲特与盖茨在1998年、2005年、2009年及2017年的校园对谈。这个顺序是编辑建议。
+先读1984年专题，了解价格与价值、安全边际和业绩证据；再读1991、1994及1998年实录，观察原则怎样进入企业判断和个人选择。随后比较巴菲特与盖茨的校园对谈。这个顺序是编辑建议。
 
-不同资料的可靠程度不同：学校页面可确认活动背景；流传实录可能经过编辑并带有听录错误；学生笔记包含记忆转述；视频转存的上传日期通常晚于活动本身。引用具体话语时应回到对应原件或录音。
+学校报道用于确认活动背景，不能替代全场问答；流传实录可能有听录错误，学生笔记也可能包含记忆转述。视频上传日不能直接当作演讲日。引用具体话语应回到对应原件或录音。

@@ -1596,5 +1596,100 @@
         }
       ]
     }
-  ]
+  ],
+  "university_chinese_translations": {
+    "documents": 8,
+    "word_pages": 98,
+    "counted_separately_from_main_editions": true,
+    "files": [
+      {
+        "id": "1991-notre-dame",
+        "markdown": "大学演讲/1991-Notre-Dame-中文全文.md",
+        "word": "大学演讲/1991-Notre-Dame-中文全文.docx",
+        "markdown_sha256": "c0a2ebdc547d5336235da641a43c2d9b0a3421719e63fa20776412fedcfdc545",
+        "word_sha256": "cb0c095e873029ff78a043537ae5aaf20fd5af6a001c78405204e4353054276b",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 31
+      },
+      {
+        "id": "1994-nebraska",
+        "markdown": "大学演讲/1994-10-10-Nebraska-中文全文.md",
+        "word": "大学演讲/1994-10-10-Nebraska-中文全文.docx",
+        "markdown_sha256": "296fda9b5311f9d488d120fd38f77d163d0973dc626383b97cf7ee3fbdff5e81",
+        "word_sha256": "f67721a89b6c0ef2ad510123646cf647e8176ccf4a7b85d93dfc37eb1230c221",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 22
+      },
+      {
+        "id": "1996-north-carolina",
+        "markdown": "大学演讲/1996-North-Carolina-回顾第一篇-中文.md",
+        "word": "大学演讲/1996-North-Carolina-回顾第一篇-中文.docx",
+        "markdown_sha256": "e8b7003afac2823f39d6d8d3b24078ec6974e17f8b38d73ee9da8914ae95648d",
+        "word_sha256": "fb1d57f457d1240b8b1314626cc28a9692b451313cf2a0f90d2dd4a1b6144ed0",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 2
+      },
+      {
+        "id": "1998-washington",
+        "markdown": "大学演讲/1998-Washington-中文全文.md",
+        "word": "大学演讲/1998-Washington-中文全文.docx",
+        "markdown_sha256": "a56cb34a4094a550d11bd76e00ec13e09606561d8d77eed02134c6a3eff98a6d",
+        "word_sha256": "046910e04e84364a93852ed402d09b428874e3a250491f9ecc5588ede7348e88",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 13
+      },
+      {
+        "id": "1998-florida",
+        "markdown": "大学演讲/1998-10-15-Florida-中文全文.md",
+        "word": "大学演讲/1998-10-15-Florida-中文全文.docx",
+        "markdown_sha256": "f7731b909755af44e582332b94fa1da95b93fbdefe135499cef52eb873f7f012",
+        "word_sha256": "3cc5deae373dfa140610a049833312fa08658cf3132717818f606eeafce0e37c",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 18
+      },
+      {
+        "id": "1998-florida",
+        "markdown": "大学演讲/1998-Florida-校方回顾-中文.md",
+        "word": "大学演讲/1998-Florida-校方回顾-中文.docx",
+        "markdown_sha256": "ca06634956dc6d2a160d07463ec016f856287c82f89e0c5c0bc4479ffe93d8a7",
+        "word_sha256": "9d5f6faae2b8406575440f3ccfb3890b2d8b7cdd88df3ee9d1e740822c5e67a0",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 1
+      },
+      {
+        "id": "2001-georgia",
+        "markdown": "大学演讲/2001-Georgia-实录第一部分-中文.md",
+        "word": "大学演讲/2001-Georgia-实录第一部分-中文.docx",
+        "markdown_sha256": "71aaafafc86964b68f65324ab48394de8636c227e7be84d37aa14d407315c345",
+        "word_sha256": "ad3a9193fe2eb2d62af4463e98df6aeb40f2784637385413a62fbc8dc854b120",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 10
+      },
+      {
+        "id": "2005-nebraska",
+        "markdown": "大学演讲/2005-Nebraska-校报报道-中文.md",
+        "word": "大学演讲/2005-Nebraska-校报报道-中文.docx",
+        "markdown_sha256": "3e46b545cf87ddb66c7887d92661a156cf5152e758b0c6468244bcd21837513e",
+        "word_sha256": "936465d18a14b99b6cad537dc0dccff05ac321043de9740a4d5f23e0fca48121",
+        "numeric_sequence": "passed",
+        "chinese_character_sequence": "passed",
+        "english_word_sequence": "passed",
+        "word_pages": 1
+      }
+    ]
+  }
 }

@@ -76,7 +76,28 @@ def main():
     for lang in ['中文版','英文版','中英对照版']:edition_checks.append(check_word_pair(ROOT/lang/(r['edition_stem']+'.md')))
    supplements.append(dict(id=r['id'],source_file=r['source_file'],sha256=r['sha256'],source_status='passed',translation_status=r['translation_status'],editions=edition_checks))
  extra=sum(len(r['editions']) for r in supplements)
+ university=[]
+ university_meta=ROOT/'大学演讲/来源清单.json'
+ if university_meta.exists():
+  meta=json.loads(university_meta.read_text())
+  audit_path=ROOT/'校对记录/大学演讲翻译审核.json'
+  translated=[]
+  for entry in meta['campus_entries']:
+   for tr in ([entry['translated_chinese']] if entry.get('translated_chinese') else [])+entry.get('translated_reports',[]):
+    translated.append((entry,tr))
+  if translated:
+   ua=json.loads(audit_path.read_text());by_word={r['word']:r for r in ua['files']}
+   for r,tr in translated:
+    pair=check_word_pair(ROOT/'大学演讲'/tr['markdown'])
+    bound=by_word[pair['word']]
+    assert pair['word_sha256']==bound['word_sha256'] and pair['markdown_sha256']==bound['markdown_sha256']
+    source_sha=tr.get('source_sha256') or r['verified_pdf']['sha256']
+    assert source_sha==bound['source_sha256']
+    assert bound['word_pages']==len(bound['page_checks'])
+    university.append(dict(id=r['id'],**pair,word_pages=bound['word_pages']))
+   assert len(university)==ua['documents']
  report=dict(years=48,markdown_files=144+extra,word_files=144+extra,original_files=48+len(supplements),annual_original_files=48,supplemental_original_files=len(supplements),completed_supplemental_translations=sum(r['translation_status']=='complete' for r in supplements),source_hashes='passed',local_markdown_links='passed',word_text_preservation='passed',editions=results,supplemental_sources=supplements)
+ report['university_chinese_translations']={'documents':len(university),'word_pages':sum(r['word_pages'] for r in university),'counted_separately_from_main_editions':True,'files':university}
  (ROOT/'校对记录/项目检查.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  audit_collection()
  print(f'48 original annual translations / {144+extra} Markdown / {144+extra} Word / {48+len(supplements)} originals ({len(supplements)} supplemental): source hashes, links and Word text checks passed.')

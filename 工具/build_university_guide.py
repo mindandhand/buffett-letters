@@ -15,7 +15,7 @@ def main():
  meta=json.loads((folder/'来源清单.json').read_text())
  records=meta['campus_entries']+meta['student_visits']+meta['unverified_leads']
  links={s['label']:s['url'] for r in records for s in r['sources']}
- links.update({'下载目录与导读Word':out.name,'来源清单':'来源清单.json','项目首页':'../README.md'})
+ links.update({'下载目录与导读Word':out.name,'来源清单':'来源清单.json','项目首页':'../README.md','翻译审核记录':'../校对记录/大学演讲翻译审核.json'})
  doc=Document(out)
  for p in doc.paragraphs:
   labels=p.text.split(' · ')

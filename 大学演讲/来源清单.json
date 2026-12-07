@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-04",
+  "checked_on": "2026-12-07",
   "scope": "Known campus lectures and conversations, plus separately identified Omaha student visits. This is a sourced reading catalogue, not an exhaustive list of all university appearances.",
   "campus_entries": [
     {
@@ -31,7 +31,7 @@
       "date": "1991年春",
       "school": "圣母大学",
       "title": "面向教师及学生的三场讲座",
-      "status": "英文实录与导读",
+      "status": "三场讲座实录中文已译",
       "kind": "轻度编辑的三场实录合辑",
       "summary": "重点是把股票当作企业所有权，先说明企业为什么值这个价，再决定是否购买。能力、耐心与独立判断要一起发挥作用；找到好主意之后，还要避免用坏主意把成果抵消。",
       "note": "PDF共48页，开头是整理者摘要，后面是讲座实录；“39页”指实录部分，并非下载文件总页数。原件含听不清、录音结束等标记，不宜把所有句子当成经本人审定的逐字稿。学校档案也登记了1991年春讲座。",
@@ -44,6 +44,14 @@
         {
           "label": "圣母大学档案目录",
           "url": "https://archives.nd.edu/findaids/ead/index/retired/NDP096.HTM"
+        },
+        {
+          "label": "圣母大学中文全文",
+          "url": "1991-Notre-Dame-中文全文.md"
+        },
+        {
+          "label": "圣母大学中文Word",
+          "url": "1991-Notre-Dame-中文全文.docx"
         }
       ],
       "verified_pdf": {
@@ -53,6 +61,13 @@
         "sha256": "df79d0102bf3658c48b93326d01e5c95c22a9c5ec3ab4da2e21805bae49874fe",
         "availability": "source_link_only_in_repository",
         "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
+      },
+      "translation_note": "已完整翻译PDF第10至48页的三场讲座实录，共39页原文；前9页为整理者重复选摘，未重复收入。中文Word为31页。",
+      "translated_chinese": {
+        "markdown": "1991-Notre-Dame-中文全文.md",
+        "word": "1991-Notre-Dame-中文全文.docx",
+        "scope": "已完整翻译PDF第10至48页的三场讲座实录，共39页原文；前9页为整理者重复选摘，未重复收入。中文Word为31页。",
+        "english_and_bilingual_editions": "not_generated_in_this_batch"
       }
     },
     {
@@ -60,15 +75,23 @@
       "date": "1994-10-10",
       "school": "内布拉斯加大学林肯分校",
       "title": "E J Faulkner Lecture",
-      "status": "英文扫描实录与资料说明",
+      "status": "26页扫描材料中文已译",
       "kind": "带封面及介绍的扫描讲座资料",
       "summary": "这份资料适合与年度信配合阅读。先读讲座介绍，确认大学商学院与Faulkner讲座背景，再读正文和问答。文件上的传真日期属于流转记录，演讲日期应以题名页为准。",
-      "note": "PDF共26页，题名页明确标注1994年10月10日；当前保存的是Tilson网站提供的扫描版本。本条仅提供阅读说明，未依据扫描件生成逐句中文译文。",
+      "note": "PDF共26页，题名页明确标注1994年10月10日。已通过OCR辅助并对照扫描件，译完封面文字、人物及主持人介绍、开场和全部问答，传真流转信息不作正文。",
       "pdf": "1994-10-10-Nebraska-English.pdf",
       "sources": [
         {
           "label": "英文扫描PDF",
           "url": "https://tilsonfunds.com/BuffettUofNebraskaspeech.pdf"
+        },
+        {
+          "label": "内布拉斯加1994中文译文",
+          "url": "1994-10-10-Nebraska-中文全文.md"
+        },
+        {
+          "label": "内布拉斯加1994中文Word",
+          "url": "1994-10-10-Nebraska-中文全文.docx"
         }
       ],
       "verified_pdf": {
@@ -78,17 +101,26 @@
         "sha256": "761600831daf9aa29b94c5233324b688a8e24b3a72a68863099e81cf25e10b33",
         "availability": "source_link_only_in_repository",
         "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
-      }
+      },
+      "translated_chinese": {
+        "markdown": "1994-10-10-Nebraska-中文全文.md",
+        "word": "1994-10-10-Nebraska-中文全文.docx",
+        "scope": "全文覆盖26页扫描件文字，包括封面、人物及主持人介绍、开场和全部问答；传真页眉页脚与装饰校徽不收入。",
+        "word_pages": 22,
+        "source_sha256": "761600831daf9aa29b94c5233324b688a8e24b3a72a68863099e81cf25e10b33",
+        "english_and_bilingual_editions": "not_generated_in_this_batch"
+      },
+      "translation_note": "全文覆盖26页扫描件文字，包括封面、人物及主持人介绍、开场和全部问答；传真页眉页脚与装饰校徽不收入。 中文Word为22页。"
     },
     {
       "id": "1996-north-carolina",
       "date": "1996年",
       "school": "北卡罗来纳大学",
       "title": "面向MBA学生的演讲与问答",
-      "status": "视频与节选线索",
+      "status": "回顾第一篇中文已译 全场待补",
       "kind": "第三方视频转存及六篇回顾系列入口",
       "summary": "已找到的回顾涉及所罗门兄弟事件、管理者判断、企业估值与学生提问。适合研究巴菲特怎样把投资原则用于具体经营问题；回顾文章只是原活动的部分呈现。",
-      "note": "年份来自视频说明与回顾系列，本轮未确认具体月日或校方发布页。视频链接已检索到，但未在本轮完整播放；六篇回顾的第一篇不能登记成完整实录。",
+      "note": "已下载的六篇系列第一篇完整译完，保留回顾作者叙述，不当作巴菲特全场逐字稿。尚未收齐其余五篇。",
       "sources": [
         {
           "label": "视频转存",
@@ -97,15 +129,37 @@
         {
           "label": "六篇回顾系列第一篇",
           "url": "https://www.gurufocus.com/news/80457/warren-buffett-unc-talk-part-1-of-6"
+        },
+        {
+          "label": "北卡罗来纳中文译文",
+          "url": "1996-North-Carolina-回顾第一篇-中文.md"
+        },
+        {
+          "label": "北卡罗来纳中文Word",
+          "url": "1996-North-Carolina-回顾第一篇-中文.docx"
         }
-      ]
+      ],
+      "translated_chinese": {
+        "markdown": "1996-North-Carolina-回顾第一篇-中文.md",
+        "word": "1996-North-Carolina-回顾第一篇-中文.docx",
+        "scope": "已下载六篇回顾系列的第一篇正文完整译完；不是全场实录，未声称六篇已收齐。",
+        "word_pages": 2,
+        "source_sha256": "8afa4f4d3a21bc1c9e8e8a6c5409aacfc98e22c807a027bd7139d4551889f953",
+        "english_and_bilingual_editions": "not_generated_in_this_batch"
+      },
+      "translation_note": "已下载六篇回顾系列的第一篇正文完整译完；不是全场实录，未声称六篇已收齐。 中文Word为2页。",
+      "verified_local_source": {
+        "name": "1996-north-carolina-2-8afa4f4d.html",
+        "sha256": "8afa4f4d3a21bc1c9e8e8a6c5409aacfc98e22c807a027bd7139d4551889f953",
+        "kind": "downloaded_html"
+      }
     },
     {
       "id": "1998-washington",
       "date": "1998年5月下旬",
       "school": "华盛顿大学 西雅图",
       "title": "巴菲特与盖茨对谈",
-      "status": "英文编辑报道与导读",
+      "status": "财富编辑报道中文已译",
       "kind": "财富杂志编辑整理的对谈",
       "summary": "巴菲特把理性、性格和习惯看成发挥能力的关键，盖茨则从软件行业解释专注与机会。两人的经历不同，但都把成功与持续做自己喜欢的事联系起来。",
       "note": "17页PDF题头的1998年7月20日是《财富》刊期。导言把现场放在5月下旬的星期五，本目录不将刊期当作活动日期。这里是西雅图University of Washington，不是圣路易斯Washington University。报道经过编辑，不登记为逐字实录。",
@@ -115,6 +169,14 @@
         {
           "label": "财富编辑报道英文PDF",
           "url": "https://tilsonfunds.com/Bill%26WarrenShow.pdf"
+        },
+        {
+          "label": "华盛顿大学中文全文",
+          "url": "1998-Washington-中文全文.md"
+        },
+        {
+          "label": "华盛顿大学中文Word",
+          "url": "1998-Washington-中文全文.docx"
         }
       ],
       "verified_pdf": {
@@ -124,6 +186,13 @@
         "sha256": "1b0c615bd186676c3074658f9c2561fc9f2d7ce095acd0431bb7a39f7248c77e",
         "availability": "source_link_only_in_repository",
         "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
+      },
+      "translation_note": "已完整翻译17页《财富》编辑报道，包括导言及七组话题问答；它不是未经编辑的现场逐字稿。中文Word为13页。",
+      "translated_chinese": {
+        "markdown": "1998-Washington-中文全文.md",
+        "word": "1998-Washington-中文全文.docx",
+        "scope": "已完整翻译17页《财富》编辑报道，包括导言及七组话题问答；它不是未经编辑的现场逐字稿。中文Word为13页。",
+        "english_and_bilingual_editions": "not_generated_in_this_batch"
       }
     },
     {
@@ -131,7 +200,7 @@
       "date": "1998-10-15",
       "school": "佛罗里达大学",
       "title": "商学院演讲与MBA问答",
-      "status": "英文实录与导读",
+      "status": "讲座实录中文已译",
       "kind": "24页流传实录及校方回顾",
       "summary": "开场先谈品格与习惯，再用“投资同学未来收入”的设问，让学生想清楚自己欣赏什么样的人。随后讨论企业理解、估值和投资心态。它把职业选择与投资判断放在同一个理性框架下。",
       "note": "校方2019年回顾确认1998年到访；10月15日见实录题名。流传稿在诚信、聪明与精力的段落有first two与后文不一致的文字，应保留异文并对照录音，不据此改成“前两项缺一不可”。",
@@ -144,6 +213,22 @@
         {
           "label": "佛罗里达大学回顾",
           "url": "https://warrington.ufl.edu/news/warren-buffett-to-mba-students-this-is-what-sets-apart-a-big-winner-from-the-rest-of-the-pack/"
+        },
+        {
+          "label": "佛罗里达大学中文全文",
+          "url": "1998-10-15-Florida-中文全文.md"
+        },
+        {
+          "label": "佛罗里达大学中文Word",
+          "url": "1998-10-15-Florida-中文全文.docx"
+        },
+        {
+          "label": "佛罗里达校方回顾中文",
+          "url": "1998-Florida-校方回顾-中文.md"
+        },
+        {
+          "label": "佛罗里达校方回顾Word",
+          "url": "1998-Florida-校方回顾-中文.docx"
         }
       ],
       "verified_pdf": {
@@ -153,17 +238,33 @@
         "sha256": "38e7192ffe37eedfba26bc643f668c2268251d33611a4e23591a98a231499a74",
         "availability": "source_link_only_in_repository",
         "verification": "PDF opens; title/date and source type checked; not a complete sentence-by-sentence transcript verification"
-      }
+      },
+      "translation_note": "已完整翻译24页流传实录，保留开场、问答、幽默及录音标记，并标注原稿的数字、单位及语句疑点。中文Word为18页。",
+      "translated_chinese": {
+        "markdown": "1998-10-15-Florida-中文全文.md",
+        "word": "1998-10-15-Florida-中文全文.docx",
+        "scope": "已完整翻译24页流传实录，保留开场、问答、幽默及录音标记，并标注原稿的数字、单位及语句疑点。中文Word为18页。",
+        "english_and_bilingual_editions": "not_generated_in_this_batch"
+      },
+      "translated_reports": [
+        {
+          "markdown": "1998-Florida-校方回顾-中文.md",
+          "word": "1998-Florida-校方回顾-中文.docx",
+          "scope": "校方2019年短文正文、题名、署名及刊期；不包含其站外CNBC链接文章。",
+          "source_sha256": "dc6fb8d5fe92776294d82cc203ab0db98cea69aa1088ac25b6a75d6f321d1d5f",
+          "word_pages": 1
+        }
+      ]
     },
     {
       "id": "2001-georgia",
       "date": "2001-07-18",
       "school": "佐治亚大学",
       "title": "Terry Leadership Speaker Series",
-      "status": "校方视频与实录节选入口",
+      "status": "实录第一部分中文已译 全场待补",
       "kind": "学校频道视频及第三方分篇转录",
       "summary": "学生提问前有简短开场。已核对的文字入口保留了试麦与内布拉斯加橄榄球队的笑话，可用来体会巴菲特怎样先拉近距离，再进入商业话题。",
-      "note": "活动日期见Terry商学院官方频道视频说明。视频上传日期不是演讲日期；GuruFocus链接标明Part 1，不能把这一篇当作全场。视频未在本轮完整播放或逐句核验字幕。",
+      "note": "已下载实录第一部分的68个文本段均已翻译，包含主持人介绍、开场与所载问答；尚未收齐整场。",
       "sources": [
         {
           "label": "Terry商学院官方视频",
@@ -172,18 +273,40 @@
         {
           "label": "英文实录第一部分",
           "url": "https://www.gurufocus.com/news/217042/warren-buffett-speech-to-university-of-georgia-students-part-1-archive-2001"
+        },
+        {
+          "label": "佐治亚中文译文",
+          "url": "2001-Georgia-实录第一部分-中文.md"
+        },
+        {
+          "label": "佐治亚中文Word",
+          "url": "2001-Georgia-实录第一部分-中文.docx"
         }
-      ]
+      ],
+      "translated_chinese": {
+        "markdown": "2001-Georgia-实录第一部分-中文.md",
+        "word": "2001-Georgia-实录第一部分-中文.docx",
+        "scope": "已下载实录第一部分全文，68个原文文本段均有译文；不是全场实录。",
+        "word_pages": 10,
+        "source_sha256": "4d6f1a2820ad6d36efcaedf8dc50a1a8c039909b1e4a299ad9840ec3f0661941",
+        "english_and_bilingual_editions": "not_generated_in_this_batch"
+      },
+      "translation_note": "已下载实录第一部分全文，68个原文文本段均有译文；不是全场实录。 中文Word为10页。",
+      "verified_local_source": {
+        "name": "2001-georgia-2-4d6f1a28.html",
+        "sha256": "4d6f1a2820ad6d36efcaedf8dc50a1a8c039909b1e4a299ad9840ec3f0661941",
+        "kind": "downloaded_html"
+      }
     },
     {
       "id": "2005-nebraska",
       "date": "2005-09-30",
       "school": "内布拉斯加大学林肯分校",
       "title": "巴菲特与盖茨重返校园",
-      "status": "校方活动记录与导读",
+      "status": "校报短文中文已译 全场待补",
       "kind": "学生论坛及电视节目相关活动",
       "summary": "两人与商学院学生进行即席问答，是校园交流而非年度股东大会。学校事后报道记载了90分钟问答，并把盖茨另行介绍技术愿景的活动分开叙述。阅读时要注意区分同日不同环节。",
-      "note": "活动日期由校方预告与事后校报交叉确认。本轮没有获得可核验的全场逐字稿，也未把活动报道当作实录。",
+      "note": "已翻译下载校报首页Big Men on Campus图文说明，明确记载92名学生、90分钟问答；未取得全场逐字稿。",
       "sources": [
         {
           "label": "校方事后报道",
@@ -192,8 +315,30 @@
         {
           "label": "校方活动预告",
           "url": "https://newsroom.unl.edu/releases/2005/09/01/Warren%2BBuffett%2C%2BBill%2BGates%2Bto%2Btalk%2Bto%2BUNL%2Bstudents%2BSept.%2B30"
+        },
+        {
+          "label": "内布拉斯加2005中文译文",
+          "url": "2005-Nebraska-校报报道-中文.md"
+        },
+        {
+          "label": "内布拉斯加2005中文Word",
+          "url": "2005-Nebraska-校报报道-中文.docx"
         }
-      ]
+      ],
+      "translated_chinese": {
+        "markdown": "2005-Nebraska-校报报道-中文.md",
+        "word": "2005-Nebraska-校报报道-中文.docx",
+        "scope": "校报首页Big Men on Campus完整图文说明；不包含无关新闻和未下载的全场问答。",
+        "word_pages": 1,
+        "source_sha256": "b07fdf9066f0f2e20fa6ec6a94a710caffb2a24c0db336f700190b3ed8ec4e5e",
+        "english_and_bilingual_editions": "not_generated_in_this_batch"
+      },
+      "translation_note": "校报首页Big Men on Campus完整图文说明；不包含无关新闻和未下载的全场问答。 中文Word为1页。",
+      "verified_local_source": {
+        "name": "2005-nebraska-1.html",
+        "sha256": "b07fdf9066f0f2e20fa6ec6a94a710caffb2a24c0db336f700190b3ed8ec4e5e",
+        "kind": "downloaded_html"
+      }
     },
     {
       "id": "2009-columbia",
@@ -282,8 +427,12 @@
       ]
     }
   ],
-  "completed_full_translations": 1,
-  "new_full_translations": 0,
+  "completed_full_translations": 5,
+  "new_full_translations": 4,
   "new_remote_pdf_links_checked": 4,
-  "word_guide": "大学演讲目录与导读.docx"
+  "word_guide": "大学演讲目录与导读.docx",
+  "new_chinese_documents": 8,
+  "new_chinese_word_pages": 98,
+  "new_partial_event_translations": 2,
+  "new_school_report_translations": 2
 }

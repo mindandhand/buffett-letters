@@ -1,0 +1,1014 @@
+{
+  "checked_on": "2026-12-07",
+  "scope": "大学演讲独立中文译本8份；4份完整PDF文本、2份已下载系列第一篇或第一部分、2份校方短报道。主文库56份资料及168份三版本Word另计。",
+  "documents": 8,
+  "word_pages": 98,
+  "translated_source_pdf_pages": 106,
+  "all_words_rendered": true,
+  "all_final_pages_visually_viewed": true,
+  "blank_pages": 0,
+  "text_outside_page": 0,
+  "numeric_triage_note": "大额单位比较用于排查，不能替代语义核对；零漏译标记不等于独立人工终审。",
+  "numeric_flags_adjudicated": [
+    {
+      "document": "1998-10-15-Florida-中文全文",
+      "source_page": 4,
+      "flags": [
+        {
+          "source": "0.75 billion",
+          "value": "750000000"
+        }
+      ],
+      "resolution": "人工对照：原文3 and 3/4 billion即37.5亿美元，译文正确；通用数值解析器只识别3/4，属于误报。原文分项金额合计40亿美元的矛盾另有译者校记。"
+    }
+  ],
+  "independent_human_review": false,
+  "pending": [
+    "1996年六篇回顾仅完成已下载第一篇，其余五篇及全场视频尚待取得可核验正文。",
+    "2001年已下载实录第一部分译完；其余部分及全场视频尚待取得可核验正文。",
+    "2005年只取得校报首页活动图文说明，未取得90分钟全场实录。",
+    "2009、2017年原入口下载失败；未取得全场实录，未登记全文译完。",
+    "本批新增8份仅生成中文Word，英文整理版与中英对照Word尚未生成。"
+  ],
+  "files": [
+    {
+      "markdown": "大学演讲/1991-Notre-Dame-中文全文.md",
+      "word": "大学演讲/1991-Notre-Dame-中文全文.docx",
+      "markdown_sha256": "c0a2ebdc547d5336235da641a43c2d9b0a3421719e63fa20776412fedcfdc545",
+      "word_sha256": "cb0c095e873029ff78a043537ae5aaf20fd5af6a001c78405204e4353054276b",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "source_file_name": "1991-Notre-Dame-English.pdf",
+      "source_sha256": "df79d0102bf3658c48b93326d01e5c95c22a9c5ec3ab4da2e21805bae49874fe",
+      "source_pdf_pages_translated": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "excluded_source_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "excluded_note": "前9页为整理者重复选摘，三场实录全文在第10至48页",
+      "word_pages": 31,
+      "english_words": 23481,
+      "chinese_characters": 27419,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 1075,
+          "image_sha256": "1ca31030400ce9637be911f4233a663ae908eb5da04a35fd3f85b13eae6aba4b",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 2,
+          "characters": 1422,
+          "image_sha256": "2ff8a096dae649244180f8fc6585b57028e0d40dd0ea4e5e5be4180240607d1b",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 3,
+          "characters": 1315,
+          "image_sha256": "3f7075d6a2f55b928abbabf4d1b141b75a8ba48f333b853292e051207198566d",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 4,
+          "characters": 1227,
+          "image_sha256": "963c3a8a637b08e6514e800f3a6cf51d26d1cdb16c04720dfcd6a431aa30ad6b",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 5,
+          "characters": 1340,
+          "image_sha256": "37b517f37c32775419f8ac4adaaa4862c0102220fb4c3d7f2f4313cce6781948",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 6,
+          "characters": 1138,
+          "image_sha256": "73a391b49252fb75000bd2b33808597ccba1797184cfae16aa48f04425f770da",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 7,
+          "characters": 1306,
+          "image_sha256": "495a9bcfb75ca578f67903572666a75debf957386dd6c0879eb91b9bf414cac0",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 8,
+          "characters": 1258,
+          "image_sha256": "0385d3a9339be4a425f037ec2703b0c6dc7d050a208f9fb5d04f9c75d1773bb4",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 9,
+          "characters": 1224,
+          "image_sha256": "d110f2de0a7140c3072f02a413b070fb77ef03499ba60f7da37eee359d53d2fb",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 10,
+          "characters": 1245,
+          "image_sha256": "c626c9bd316b85b568bda5b5dc4cf7182c184a81276c4fb59fb9fe8b4c2da0f3",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 11,
+          "characters": 1023,
+          "image_sha256": "227f26ad70d166b4dc6bfd72b72e08e07fad562d7068c9fc65aff93d137d36c8",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 12,
+          "characters": 964,
+          "image_sha256": "de53afadbf48ed4c0231df908f695d07593e7ee961a1ff852fd61f7a9b0af9cf",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 13,
+          "characters": 1184,
+          "image_sha256": "3a0cab7cab4a611621a7e8518bd8c656129dbbbf15a3d8fbb32d541423e2544c",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 14,
+          "characters": 1190,
+          "image_sha256": "33db2711c29f72524dcae2b90224b78a8e1893f33859873e5b11df9a32ea39fd",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 15,
+          "characters": 1189,
+          "image_sha256": "2ff2a850c74b3a15e5b62636aedbfc259f75ea516a95cd48de14edc8362793dc",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 16,
+          "characters": 1200,
+          "image_sha256": "2b07712019436240030095b9b7a2d43d126da1694d4dd72d055f2ee5838dcde2",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 17,
+          "characters": 1358,
+          "image_sha256": "6fb4ba22ebac7ea3f3866cf9861e9dc00aeffa07c6a95a9ca93552364456aec1",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 18,
+          "characters": 1234,
+          "image_sha256": "ee3d20cc073824e580a3809e6e717add43fa17d176b9de2567b9f4017f077ef5",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 19,
+          "characters": 1066,
+          "image_sha256": "d8e192d57481e5fba36bb3a474089a341b54a37df172be68ba6ded9384fdb036",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 20,
+          "characters": 1070,
+          "image_sha256": "f424a965c729d6b97abf508e99dfb131ac136bb1a297080efcd9af15c8b3ecd4",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 21,
+          "characters": 1022,
+          "image_sha256": "4e1f401e6138acc693b947227e131dfb28d4cd427693693add6423fcf4400127",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 22,
+          "characters": 1020,
+          "image_sha256": "4ca62aa92aa02410226acd5ff17accae17de4fa773b466b539d091b059baf829",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 23,
+          "characters": 1098,
+          "image_sha256": "62b53bcf4c5e1568f0a8e6abe0d29c3e6807d38ea147ba228aba7a28224b8089",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 24,
+          "characters": 1041,
+          "image_sha256": "207ec6b8fe7e910edf7c42f99b0d9a055a955a1df59ce48b1d2399d529fbfc0c",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 25,
+          "characters": 1132,
+          "image_sha256": "1dbe425805781660267f104fefe005bf76e437073365b9e2cfd5441ab5b2cda5",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 26,
+          "characters": 1157,
+          "image_sha256": "0a968eaa6a4da4f23aa26515eee4804ab9b8948b528c385d49b1c128d0241663",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 27,
+          "characters": 1152,
+          "image_sha256": "594337680c05d48bdab7f4529ce4a93aec901960d5c86d707a7c91acd0f56031",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 28,
+          "characters": 1025,
+          "image_sha256": "99071332e0992dd7cf3beb646ac6f53466ce202ae0a8615d65960285b42886b4",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 29,
+          "characters": 1098,
+          "image_sha256": "d07730ba19d0456657a13f8c1cce68eb46e41e9ef81637feb9901c60ee5cb277",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 30,
+          "characters": 1054,
+          "image_sha256": "b57755a83e1a37e1e0849523015234cc08e997a32057c2c66bc8f5b93f1210e7",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 31,
+          "characters": 305,
+          "image_sha256": "826fd5d560c97c6e19a3cff5aebfcf5125b26a78cfe38ad466fe57d8fa7b575a",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见文字裁切、重叠、缺字或空白页。",
+      "translation_review": "依据本地原稿逐页翻译，核对大额数字与原稿疑点；保留原稿编辑补注和录音缺损标记。",
+      "independent_human_review": false
+    },
+    {
+      "markdown": "大学演讲/1998-Washington-中文全文.md",
+      "word": "大学演讲/1998-Washington-中文全文.docx",
+      "markdown_sha256": "a56cb34a4094a550d11bd76e00ec13e09606561d8d77eed02134c6a3eff98a6d",
+      "word_sha256": "046910e04e84364a93852ed402d09b428874e3a250491f9ecc5588ede7348e88",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "source_file_name": "1998-Washington-Fortune-English.pdf",
+      "source_sha256": "1b0c615bd186676c3074658f9c2561fc9f2d7ce095acd0431bb7a39f7248c77e",
+      "source_pdf_pages_translated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "excluded_source_pages": [],
+      "excluded_note": null,
+      "word_pages": 13,
+      "english_words": 8647,
+      "chinese_characters": 11987,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 1167,
+          "image_sha256": "c57144c586385c76c9930f875075d1e31bde2addfa3e3490571d3863ab74d8a4",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 2,
+          "characters": 1157,
+          "image_sha256": "5ee90f66953f6081ac92817295d72fae9402e9add575f1f7fd343da8a566521b",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 3,
+          "characters": 1060,
+          "image_sha256": "86dc0baae1999dc08a217dd9dd89a2e91baba48821b0e62d2e58696a05cd0a3d",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 4,
+          "characters": 979,
+          "image_sha256": "9cb775ef0520bdf477051e7e458ec43d45e248700d3d0b745b2152d370bb7544",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 5,
+          "characters": 1109,
+          "image_sha256": "ad107727404b46b13a7689c7129f1b6779a4cc18e3028bf071d6deb43538b52d",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 6,
+          "characters": 1128,
+          "image_sha256": "5ec86159709779d6e8623f4c8ff52954dd65eb8c72c81b632461625917987d26",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 7,
+          "characters": 1175,
+          "image_sha256": "201ca3b2fa2a3a520d1f105b33ada9cec2a4590d60ffae6ce961fc1a351cb198",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 8,
+          "characters": 1238,
+          "image_sha256": "30a55fa4513fc7b4798cecd32ef5655a9accf6a6db1a2194b78198c541608c90",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 9,
+          "characters": 1135,
+          "image_sha256": "fb01f2e984503a74e945e1e3c95324e82a772ec8829ae6c4d099972882799649",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 10,
+          "characters": 1042,
+          "image_sha256": "4e50c6f6a04928c74e615e2758a33ffaf5f4e2d717a06f84ae787ae1979b19de",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 11,
+          "characters": 1123,
+          "image_sha256": "2d45205b9afa782f9fadc74675d8e29d768ce61afc4182bbd0901b12c3713e2f",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 12,
+          "characters": 1097,
+          "image_sha256": "389abd5c19890692c2b4bb265e17aa0d8f429089122e65abd37c448761e88f80",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 13,
+          "characters": 855,
+          "image_sha256": "3a918854adfd0fb960b2070a4ae0445478676e6949e0c2599783e4486ce46a40",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见文字裁切、重叠、缺字或空白页。",
+      "translation_review": "依据本地原稿逐页翻译，核对大额数字与原稿疑点；保留原稿编辑补注和录音缺损标记。",
+      "independent_human_review": false
+    },
+    {
+      "markdown": "大学演讲/1998-10-15-Florida-中文全文.md",
+      "word": "大学演讲/1998-10-15-Florida-中文全文.docx",
+      "markdown_sha256": "f7731b909755af44e582332b94fa1da95b93fbdefe135499cef52eb873f7f012",
+      "word_sha256": "3cc5deae373dfa140610a049833312fa08658cf3132717818f606eeafce0e37c",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "source_file_name": "1998-10-15-Florida-English.pdf",
+      "source_sha256": "38e7192ffe37eedfba26bc643f668c2268251d33611a4e23591a98a231499a74",
+      "source_pdf_pages_translated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "excluded_source_pages": [],
+      "excluded_note": null,
+      "word_pages": 18,
+      "english_words": 14892,
+      "chinese_characters": 18104,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 915,
+          "image_sha256": "8782456516cecff720d88d6265797e35fbf6cc1ccf199cdf5e514bc36356f97d",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 2,
+          "characters": 1222,
+          "image_sha256": "58a9c39a69d4ab6883106f4aa75a39759c5ef6569f179fbcfb870ebd9d127c6f",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 3,
+          "characters": 1331,
+          "image_sha256": "1a31b510950d5187240c36ab6488540cbe41691ab07b1e49a3ff147e16dba290",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 4,
+          "characters": 1265,
+          "image_sha256": "6c2dcb4ed92dc0573a9a8695c8c546797f1adeedfad50f9b6f981296e7837d52",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 5,
+          "characters": 1113,
+          "image_sha256": "3c02e3aacb604a9ec13647efea1c5958a426956896c1e00a16aad51e730e9628",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 6,
+          "characters": 1273,
+          "image_sha256": "1903607c5fc4dd45f7541bb6eb48fe9ca2881c9bc428e27575878d31f6d88919",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 7,
+          "characters": 1339,
+          "image_sha256": "f18e9c1910c291ceb46f7b38b8f1359b60c4983f928c078205fb7b56ebe3f98f",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 8,
+          "characters": 1294,
+          "image_sha256": "584de89aa26dcd1af4d960f1135a82ed9d76f82ce360f555e81e7c27ca019d4e",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 9,
+          "characters": 1327,
+          "image_sha256": "1277d41136b57e96f61e3e6dba5c8dff1f96dbe3054e7db6cf904b352db73240",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 10,
+          "characters": 1317,
+          "image_sha256": "a8b48ea21a4604861a59c066192934c184330c493a353ab749d1d04cfa386cb4",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 11,
+          "characters": 1472,
+          "image_sha256": "8be099270245fb3274ef9bdc9e3edeec3b67760ecabd011aef2a18e57d4a659f",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 12,
+          "characters": 1256,
+          "image_sha256": "16f2a64b80f034e141fd824ce42cbf638561569db3e3e065154db5c8becff13e",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 13,
+          "characters": 1136,
+          "image_sha256": "e92c17aff98cabde8ef27cbcefc04c4e0f76a8ffd968d0b1fc19518d275ec854",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 14,
+          "characters": 1250,
+          "image_sha256": "be5fddfa418938bb1b4abbcb479f7a8e30267b3ad0e843351c229f1a730ba55f",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 15,
+          "characters": 1178,
+          "image_sha256": "68d9fd0e8c276cc031e17180306517050991d58d2ef40b7a09f294ce316e1dcd",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 16,
+          "characters": 1235,
+          "image_sha256": "bf4c230948f05a9441a3684bd1e6cc3b24d55c26aa104e6707312a910e8cbca8",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 17,
+          "characters": 1197,
+          "image_sha256": "22f85dcfbef7eba5908a82f8a9da184dc75b5ada985ce4b4851fb04de4131c5e",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 18,
+          "characters": 1121,
+          "image_sha256": "1f70d706c8ff90f8c89f3bb561852f2784011539444af1de852bf23d34880c05",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见文字裁切、重叠、缺字或空白页。",
+      "translation_review": "依据本地原稿逐页翻译，核对大额数字与原稿疑点；保留原稿编辑补注和录音缺损标记。",
+      "independent_human_review": false
+    },
+    {
+      "markdown": "大学演讲/1994-10-10-Nebraska-中文全文.md",
+      "word": "大学演讲/1994-10-10-Nebraska-中文全文.docx",
+      "markdown_sha256": "296fda9b5311f9d488d120fd38f77d163d0973dc626383b97cf7ee3fbdff5e81",
+      "word_sha256": "f67721a89b6c0ef2ad510123646cf647e8176ccf4a7b85d93dfc37eb1230c221",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "id": "1994-nebraska",
+      "source_file_name": "1994-10-10-Nebraska-English.pdf",
+      "source_sha256": "761600831daf9aa29b94c5233324b688a8e24b3a72a68863099e81cf25e10b33",
+      "scope": "全文覆盖26页扫描件文字，包括封面、人物及主持人介绍、开场和全部问答；传真页眉页脚与装饰校徽不收入。",
+      "material_kind": "complete_downloaded_pdf",
+      "word_pages": 22,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 982,
+          "image_sha256": "2f9b710c89c7fdc5ddd5665fe43887355b1d191ef426c0531ffca8526d09dc95",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 2,
+          "characters": 1114,
+          "image_sha256": "046e8017991db979890051baeab6f0c0e81b40458e281868e2370d4855dccff2",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 3,
+          "characters": 1056,
+          "image_sha256": "a63ef1f995b52acf80f281ab7dfd4325819b042c18d13ea65bcf505414cc015b",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 4,
+          "characters": 1129,
+          "image_sha256": "a5fb9f0bdc5e3c77c0616e516af1edaa2d3dc09d321ad91f28343894341e47a8",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 5,
+          "characters": 1172,
+          "image_sha256": "a5f218908b105caa8756df2d5e61b6b0ac75ee95c4593128acce2da18984ad22",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 6,
+          "characters": 974,
+          "image_sha256": "39c89750335cb5e6b12e73aa2aa32455328fd0d0c2739041c9a3934ef5715563",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 7,
+          "characters": 1071,
+          "image_sha256": "6f201dca86b05a1c742cd2fd646430f5734c70793ee83fce279854468c44b09b",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 8,
+          "characters": 1093,
+          "image_sha256": "67b734a42be35f3b442d0eb1612d98f4568fb2b1d04cb9a48e80c1c29ed7f608",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 9,
+          "characters": 969,
+          "image_sha256": "f4061590abddc5fcb739f3b8ab23059dc7afdb4859084b4aba986329228acddb",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 10,
+          "characters": 1129,
+          "image_sha256": "2db48c624d90c14fba096a861df2db27582d6b171a9c475007fd06465343bacf",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 11,
+          "characters": 1072,
+          "image_sha256": "d68e2be22388f336ede0ab59aac159ef988b175d8254b0489d5d730b09c7aac4",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 12,
+          "characters": 1110,
+          "image_sha256": "e3f6b1e1ff4ae11fa805a47f524934f5820592c614027a2945617e9d4245d1f1",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 13,
+          "characters": 1049,
+          "image_sha256": "0df89dde944da51c8d8b9bfc84c995e061374347d7a31a352bf46585b03b3559",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 14,
+          "characters": 1109,
+          "image_sha256": "078ba37b80c8ec532c2ddcef34f29ba7344d81db302a1a8650d53deb20de55cd",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 15,
+          "characters": 1117,
+          "image_sha256": "f365523a79c0db39d4a725491591077f6c9109c5b30007345bff6bb9f22f7d72",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 16,
+          "characters": 1117,
+          "image_sha256": "4fce5078cce2e53374bce49d1972a6ed5adf9e8257649920fbc6c991ea9a0e9d",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 17,
+          "characters": 1086,
+          "image_sha256": "522c4fec7bea71c6dc4989ea886e701b04a3789b80134cb0ffc6fee8efe39b75",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 18,
+          "characters": 1091,
+          "image_sha256": "2f7052246afb72179b33b0a63646da9aeeb5accf82d4a187121551512f46826c",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 19,
+          "characters": 1069,
+          "image_sha256": "224b22d5437497d8b58fc9834ecc5d788fff0e0fd4eac5fbf189b0c333787436",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 20,
+          "characters": 1023,
+          "image_sha256": "1051337465897a25e43b134c7b8e762d7930205811749f84733a4e39e3e62b35",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 21,
+          "characters": 1111,
+          "image_sha256": "ce12c3fde4e0306e0c8cda07cdd22482caae1d4309e195b3a820a421e5cd0584",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 22,
+          "characters": 757,
+          "image_sha256": "d0bdcc1b4611900615b212bd9bdbea4573582d999b94711ceb6aa6825e2e51a1",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见裁切、重叠、缺字或空白页。",
+      "translation_review": "对照本地原稿核对译文、金额、百分比、笑话与来源范围；疑似转录错误有校记。",
+      "independent_human_review": false,
+      "source_pdf_pages_translated": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "source_scan_pages_visually_read": 26,
+      "ocr_note": "OCR仅作辅助，逐页查看原扫描件；未将未经校正的英文OCR作为可交付英文版。"
+    },
+    {
+      "markdown": "大学演讲/1996-North-Carolina-回顾第一篇-中文.md",
+      "word": "大学演讲/1996-North-Carolina-回顾第一篇-中文.docx",
+      "markdown_sha256": "e8b7003afac2823f39d6d8d3b24078ec6974e17f8b38d73ee9da8914ae95648d",
+      "word_sha256": "fb1d57f457d1240b8b1314626cc28a9692b451313cf2a0f90d2dd4a1b6144ed0",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "id": "1996-north-carolina",
+      "source_file_name": "1996-north-carolina-2-8afa4f4d.html",
+      "source_sha256": "8afa4f4d3a21bc1c9e8e8a6c5409aacfc98e22c807a027bd7139d4551889f953",
+      "scope": "已下载六篇回顾系列的第一篇正文完整译完；不是全场实录，未声称六篇已收齐。",
+      "material_kind": "recap_part_1",
+      "word_pages": 2,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 1081,
+          "image_sha256": "935153a7a4acbee1037e0df7fcab18c5259d1eb0f5f4773f6b6aaea1c7c942ba",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 2,
+          "characters": 301,
+          "image_sha256": "73342079ff5133321adc3b8fa4fed3f92ae3f6790b6143a5328aaf5b0e86dd66",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见裁切、重叠、缺字或空白页。",
+      "translation_review": "对照本地原稿核对译文、金额、百分比、笑话与来源范围；疑似转录错误有校记。",
+      "independent_human_review": false
+    },
+    {
+      "markdown": "大学演讲/2001-Georgia-实录第一部分-中文.md",
+      "word": "大学演讲/2001-Georgia-实录第一部分-中文.docx",
+      "markdown_sha256": "71aaafafc86964b68f65324ab48394de8636c227e7be84d37aa14d407315c345",
+      "word_sha256": "ad3a9193fe2eb2d62af4463e98df6aeb40f2784637385413a62fbc8dc854b120",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "id": "2001-georgia",
+      "source_file_name": "2001-georgia-2-4d6f1a28.html",
+      "source_sha256": "4d6f1a2820ad6d36efcaedf8dc50a1a8c039909b1e4a299ad9840ec3f0661941",
+      "scope": "已下载实录第一部分全文，68个原文文本段均有译文；不是全场实录。",
+      "material_kind": "transcript_part_1",
+      "word_pages": 10,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 1152,
+          "image_sha256": "4122def7508f6fc9ffb317c63f64bb40dca90089c4d903b500ab21409f532f57",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 2,
+          "characters": 1148,
+          "image_sha256": "6eb521cafa9219c0330fffb4905ef9eb0ed3ae218a5b5dbd0e9dad19a36e769a",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 3,
+          "characters": 1155,
+          "image_sha256": "b7650a35d016af0919423317581ebf823d4f71ad5d992b24965f0ec931ed3663",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 4,
+          "characters": 1187,
+          "image_sha256": "e48ba59a8e7942dd7eb5b348ca7dee801e528d278e23c6a2661ebf4914ce998b",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 5,
+          "characters": 1218,
+          "image_sha256": "b14236d1cc78176f8d23c40fa2d4f437776b0f1f9e762478b64686b8464d4d58",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 6,
+          "characters": 1239,
+          "image_sha256": "94d4a4bf3481ae215a479ea0058aff6f587ee14766ea2a3dd62c1d4738ae2eeb",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 7,
+          "characters": 1223,
+          "image_sha256": "06c6ec3f244090ba40a946a45365c8534584803310d05f0b858f5f35d4cac333",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 8,
+          "characters": 1239,
+          "image_sha256": "23d9a60fcccc81dfcb5f2ea1f84d4e408a0991f83e11c7ffbe58ffebfc7a8bd3",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 9,
+          "characters": 1131,
+          "image_sha256": "e58cb084f4c17e7ae24bcc59c0d54a461a1a8df4ae34e528931afc4c7cc87d73",
+          "blank": false,
+          "text_outside_page": false
+        },
+        {
+          "page": 10,
+          "characters": 234,
+          "image_sha256": "149c548ad3af185dcf08aa63bf9164111a7938d31941e6ca62dab14fb5737ec3",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见裁切、重叠、缺字或空白页。",
+      "translation_review": "对照本地原稿核对译文、金额、百分比、笑话与来源范围；疑似转录错误有校记。",
+      "independent_human_review": false,
+      "source_text_blocks_translated": 68
+    },
+    {
+      "markdown": "大学演讲/1998-Florida-校方回顾-中文.md",
+      "word": "大学演讲/1998-Florida-校方回顾-中文.docx",
+      "markdown_sha256": "ca06634956dc6d2a160d07463ec016f856287c82f89e0c5c0bc4479ffe93d8a7",
+      "word_sha256": "9d5f6faae2b8406575440f3ccfb3890b2d8b7cdd88df3ee9d1e740822c5e67a0",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "id": "1998-florida-report",
+      "source_file_name": "1998-florida-2.html",
+      "source_sha256": "dc6fb8d5fe92776294d82cc203ab0db98cea69aa1088ac25b6a75d6f321d1d5f",
+      "scope": "校方2019年短文正文、题名、署名及刊期；不包含其站外CNBC链接文章。",
+      "material_kind": "school_short_report",
+      "word_pages": 1,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 336,
+          "image_sha256": "b72e9b17867d3675aba1bc67f02c40f4e3db3f55de4a3595376a5f155bdeb385",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见裁切、重叠、缺字或空白页。",
+      "translation_review": "对照本地原稿核对译文、金额、百分比、笑话与来源范围；疑似转录错误有校记。",
+      "independent_human_review": false
+    },
+    {
+      "markdown": "大学演讲/2005-Nebraska-校报报道-中文.md",
+      "word": "大学演讲/2005-Nebraska-校报报道-中文.docx",
+      "markdown_sha256": "3e46b545cf87ddb66c7887d92661a156cf5152e758b0c6468244bcd21837513e",
+      "word_sha256": "936465d18a14b99b6cad537dc0dccff05ac321043de9740a4d5f23e0fca48121",
+      "numeric_sequence": "passed",
+      "chinese_character_sequence": "passed",
+      "english_word_sequence": "passed",
+      "id": "2005-nebraska-report",
+      "source_file_name": "2005-nebraska-1.html",
+      "source_sha256": "b07fdf9066f0f2e20fa6ec6a94a710caffb2a24c0db336f700190b3ed8ec4e5e",
+      "scope": "校报首页Big Men on Campus完整图文说明；不包含无关新闻和未下载的全场问答。",
+      "material_kind": "school_short_report",
+      "word_pages": 1,
+      "page_checks": [
+        {
+          "page": 1,
+          "characters": 348,
+          "image_sha256": "2a5d35a486e720707549359720cbe768c7ce1f750233fb602767eba812651af9",
+          "blank": false,
+          "text_outside_page": false
+        }
+      ],
+      "visual_review": "每一页最终PNG均以原图查看，未见裁切、重叠、缺字或空白页。",
+      "translation_review": "对照本地原稿核对译文、金额、百分比、笑话与来源范围；疑似转录错误有校记。",
+      "independent_human_review": false
+    }
+  ],
+  "complete_downloaded_pdf_texts": 4,
+  "partial_event_texts": 2,
+  "school_short_reports": 2
+}
